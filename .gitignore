@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project data
+data/raw/*
+data/processed/*
+
+# Python environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+.DS_Store
