@@ -1,0 +1,1315 @@
+id,date,text,matched_terms,dictionary_match,manual_label,manual_notes
+0704.1504,2007-04-11T23:04:18,"  Star patterns, reminiscent of a wide range of diffusively controlled growth
+forms from snowflakes to Saffman-Taylor fingers, are ubiquitous features of ice
+covered lakes. Despite the commonality and beauty of these ``lake stars'' the
+underlying physical processes that produce them have not been explained in a
+coherent theoretical framework. Here we describe a simple mathematical model
+that captures the principal features of lake-star formation; radial fingers of
+(relatively warm) water-rich regions grow from a central source and evolve
+through a competition between thermal and porous media flow effects in a
+saturated snow layer covering the lake. The number of star arms emerges from a
+stability analysis of this competition and the qualitative features of this
+meter-scale natural phenomena are captured in laboratory experiments.
+",[],False,,
+0704.2589,2007-04-19T19:13:07,"  Multiwavelength observations are reported here of the Be/X-ray binary pulsar
+system GRO J1008-57. Over ten years worth of data are gathered together to show
+that the periodic X-ray outbursts are dependant on both the binary motion and
+the size of the circumstellar disk. In the first instance an accurate orbital
+solution is determined from pulse periods, and in the second case the strength
+and shape of the Halpha emission line is shown to be a valuable indicator of
+disk size and its behaviour. Furthermore, the shape of the emission line
+permits a direct determination of the disk size which is in good agreement with
+theoretical estimates. A detailed study of the pulse period variations during
+outbursts determined the binary period to be 247.8, in good agreement with the
+period determined from the recurrence of the outbursts.
+",[],False,,
+0704.2656,2007-04-20T06:02:45,"  Consistent interactions that can be added to a free, Abelian gauge theory
+comprising a collection of BF models and a set of three-form gauge fields are
+constructed from the deformation of the solution to the master equation based
+on specific cohomological techniques. Under the hypotheses of smooth, local, PT
+invariant, Lorentz covariant, and Poincare invariant interactions, supplemented
+with the requirement on the preservation of the number of derivatives on each
+field with respect to the free theory, we obtain that the deformation procedure
+modifies the Lagrangian action, the gauge transformations as well as the
+accompanying algebra.
+",[],False,,
+0704.1058,2007-04-09T03:10:51,"  The discovery of the acceleration of the rate of expansion of the Universe
+fosters new explorations of the behavior of gravitation theories in the
+cosmological context. Either the GR framework is valid but a cosmic component
+with a negative equation of state is dominating the energy--matter contents or
+the Universe is better described at large by a theory that departs from GR. In
+this review we address theoretical alternatives that have been explored through
+supernovae.
+",[],False,,
+0704.0708,2007-04-05T11:46:19,"  This paper is devoted to the analysis of a second order method for recovering
+the \emph{a priori} unknown shape of an inclusion $\omega$ inside a body
+$\Omega$ from boundary measurement. This inverse problem - known as electrical
+impedance tomography - has many important practical applications and hence has
+focussed much attention during the last years. However, to our best knowledge,
+no work has yet considered a second order approach for this problem. This paper
+aims to fill that void: we investigate the existence of second order derivative
+of the state $u$ with respect to perturbations of the shape of the interface
+$\partial\omega$, then we choose a cost function in order to recover the
+geometry of $\partial \omega$ and derive the expression of the derivatives
+needed to implement the corresponding Newton method. We then investigate the
+stability of the process and explain why this inverse problem is severely
+ill-posed by proving the compactness of the Hessian at the global minimizer.
+",['important'],True,,
+0704.0107,2007-04-01T20:57:01,"  A physical law is represented by the probability distribution of a measured
+variable. The probability density is described by measured data using an
+estimator whose kernel is the instrument scattering function. The experimental
+information and data redundancy are defined in terms of information entropy.
+The model cost function, comprised of data redundancy and estimation error, is
+minimized by the creation-annihilation process.
+",[],False,,
+0704.0592,2007-04-04T15:24:04,"  The carrier spin coherence in a p-doped GaAs/(Al,Ga)As quantum well with a
+diluted hole gas has been studied by picosecond pump-probe Kerr rotation with
+an in-plane magnetic field. For resonant optical excitation of the positively
+charged exciton the spin precession shows two types of oscillations. Fast
+oscillating electron spin beats decay with the radiative lifetime of the
+charged exciton of 50 ps. Long lived spin coherence of the holes with dephasing
+times up to 650 ps. The spin dephasing time as well as the in-plane hole g
+factor show strong temperature dependence, underlining the importance of hole
+localization at cryogenic temperatures.
+",[],False,,
+0704.2471,2007-04-19T06:48:16,"  We propose a method to study the integrable cellular automata with periodic
+boundary conditions, via the tropical spectral curve and its Jacobian. We
+introduce the tropical version of eigenvector map from the isolevel set to a
+divisor class on the tropical hyperelliptic curve. We also provide some
+conjectures related to the divisor class and the Jacobian. Finally, we apply
+our method to the periodic box and ball system and clarify the
+algebro-geometrical meaning of the real torus introduced for its initial value
+problem.
+",[],False,,
+0704.2416,2007-04-18T20:07:12,"  Sunyaev-Zel'dovich (SZ) cluster surveys are considered among the most
+promising methods for probing dark energy up to large redshifts. However, their
+premise is hinged upon an accurate mass-observable relationship, which could be
+affected by the (rather poorly understood) physics of the intracluster gas. In
+this letter, using a semi-analytic model of the intracluster gas that
+accommodates various theoretical uncertainties, I develop a Fundamental Plane
+relationship between the observed size, thermal energy, and mass of galaxy
+clusters. In particular, I find that M ~ (Y_{SZ}/R_{SZ,2})^{3/4}, where M is
+the mass, Y_{SZ} is the total SZ flux or thermal energy, and R_{SZ,2} is the SZ
+half-light radius of the cluster. I first show that, within this model, using
+the Fundamental Plane relationship reduces the (systematic+random) errors in
+mass estimates to 14%, from 22% for a simple mass-flux relationship. Since
+measurement of the cluster sizes is an inevitable part of observing the SZ
+clusters, the Fundamental Plane relationship can be used to reduce the error of
+the cluster mass estimates by ~ 34%, improving the accuracy of the resulting
+cosmological constraints without any extra cost. I then argue why our
+Fundamental Plane is distinctly different from the virial relationship that one
+may naively expect between the cluster parameters. Finally, I argue that while
+including more details of the observed SZ profile cannot significantly improve
+the accuracy of mass estimates, a better understanding of the impact of
+non-gravitational heating/cooling processes on the outskirts of the
+intracluster medium (apart from external calibrations) might be the best way to
+reduce these errors.
+","['fundamental', 'promising']",True,,
+0704.1603,2007-04-12T16:04:13,"  Linear polarization in X- and gamma-rays is an important diagnostic of many
+astrophysical sources, foremost giving information about their geometry,
+magnetic fields, and radiation mechanisms. However, very few X-ray polarization
+measurements have been made, and then only mono-energetic detections, whilst
+several objects are assumed to have energy dependent polarization signatures.
+In this paper we investigate whether detection of energy dependent polarization
+from cosmic sources is possible using the Compton technique, in particular with
+the proposed PoGOLite balloon-experiment, in the 25-100 keV range. We use
+Geant4 simulations of a PoGOLite model and input photon spectra based on Cygnus
+X-1 and accreting magnetic pulsars (100 mCrab). Effective observing times of 6
+and 35 hours were simulated, corresponding to a standard and a long duration
+flight respectively. Both smooth and sharp energy variations of the
+polarization are investigated and compared to constant polarization signals
+using chi-square statistics. We can reject constant polarization, with energy,
+for the Cygnus X-1 spectrum (in the hard state), if the reflected component is
+assumed to be completely polarized, whereas the distinction cannot be made for
+weaker polarization. For the accreting pulsar, constant polarization can be
+rejected in the case of polarization in a narrow energy band with at least 50%
+polarization, and similarly for a negative step distribution from 30% to 0%
+polarization.
+","['important', 'effective']",True,,
+0704.2467,2007-04-19T06:13:29,"  We find and study four kinds of five-parameter family of six-dimensional
+coupled Painlev\'e III systems with affine Weyl group symmetry of types
+$D_5^{(1)},B_5^{(1)}$ and $D_6^{(2)}$. We show that each system is equivalent
+by an explicit birational and symplectic transformation, respectively. We also
+show that we characterize each system from the viewpoint of holomorphy.
+",[],False,,
+0704.0230,2007-04-02T16:42:38,"  The identification of basaltic asteroids in the asteroid Main Belt and the
+description of their surface mineralogy is necessary to understand the
+diversity in the collection of basaltic meteorites. Basaltic asteroids can be
+identified from their visible reflectance spectra and are classified as V-type
+in the usual taxonomies. In this work, we report visible spectroscopic
+observations of two candidate V-type asteroids, (7472) Kumakiri and (10537)
+1991 RY16, located in the outer Main Belt (a > 2.85 UA). These candidate have
+been previously identified by Roig and Gil-Hutton (2006, Icarus 183, 411) using
+the Sloan Digital Sky Survey colors. The spectroscopic observations have been
+obtained at the Calar Alto Observatory, Spain, during observational runs in
+November and December 2006. The spectra of these two asteroids show the steep
+slope shortwards of 0.70 microns and the deep absorption feature longwards of
+0.75 microns that are characteristic of V-type asteroids. However, the presence
+of a shallow but conspicuous absorption band around 0.65 microns opens some
+questions about the actual mineralogy of these two asteroids. Such band has
+never been observed before in basaltic asteroids with the intensity we detected
+it. We discuss the possibility for this shallow absorption feature to be caused
+by the presence of chromium on the asteroid surface. Our results indicate that,
+together with (1459) Magnya, asteroids (7472) Kumakiri and (10537) 1991 RY16
+may be the only traces of basaltic material found up to now in the outer Main
+Belt.
+",[],False,,
+0704.0918,2007-04-06T19:14:52,"  Conditional independence models in the Gaussian case are algebraic varieties
+in the cone of positive definite covariance matrices. We study these varieties
+in the case of Bayesian networks, with a view towards generalizing the
+recursive factorization theorem to situations with hidden variables. In the
+case when the underlying graph is a tree, we show that the vanishing ideal of
+the model is generated by the conditional independence statements implied by
+graph. We also show that the ideal of any Bayesian network is homogeneous with
+respect to a multigrading induced by a collection of upstream random variables.
+This has a number of important consequences for hidden variable models.
+Finally, we relate the ideals of Bayesian networks to a number of classical
+constructions in algebraic geometry including toric degenerations of the
+Grassmannian, matrix Schubert varieties, and secant varieties.
+",['important'],True,,
+0704.0797,2007-04-05T20:22:54,"  We calculate the self-force acting on a particle with scalar charge moving on
+a generic geodesic around a Schwarzschild black hole. This calculation requires
+an accurate computation of the retarded scalar field produced by the moving
+charge; this is done numerically with the help of a fourth-order convergent
+finite-difference scheme formulated in the time domain. The calculation also
+requires a regularization procedure, because the retarded field is singular on
+the particle's world line; this is handled mode-by-mode via the mode-sum
+regularization scheme first introduced by Barack and Ori. This paper presents
+the numerical method, various numerical tests, and a sample of results for
+mildly eccentric orbits as well as ``zoom-whirl'' orbits.
+",[],False,,
+0704.3024,2007-04-23T19:19:39,"  Light and cold extrasolar planets such as OGLE 2005-BLG-390Lb, a 5.5
+Earth-mass planet detected via microlensing, could be frequent in the Galaxy
+according to some preliminary results from microlensing experiments. These
+planets can be frozen rocky- or ocean-planets, situated beyond the snow line
+and, therefore, beyond the habitable zone of their system. They can nonetheless
+host a layer of liquid water, heated by radiogenic energy, underneath an ice
+shell surface for billions of years, before freezing completely. These results
+suggest that oceans under ice, like those suspected to be present on icy moons
+in the Solar system, could be a common feature of cold low-mass extrasolar
+planets.
+",[],False,,
+0704.3546,2007-04-26T14:05:16,"  The blasting of brittle materials with sharp particles is an important
+fabrication technology in many industrial processes. In particular, for
+micro-systems, it allows the production of devices with feature sizes down to
+few tens of microns. An important parameter of this process is the surface
+roughness of post-blasted surfaces. In this work the scaling properties of
+Pyrex glass and silicon surfaces after bombardment with alumina particles is
+investigated. The targets were bombarded at normal incidence using alumina
+particles with two different average sizes, $29\mu m$ and $9\mu m$,
+respectively. This investigation indicates that the resulting surfaces have
+multifractal properties. Applying multifractal detrended fluctuation analysis
+(MFDFA) allowed us to determine the singularity spectrum of the surfaces. This
+spectrum did not depend on the target material or on the size of the particles.
+Several parameters quantifying relevant quantities were determined. We argue
+that for scales below $5 \mu m$, fracture processes are dominant while at large
+scales long range correlations are responsible for the multifractal behaviour.
+",['important'],True,,
+0704.1076,2007-04-09T08:17:20,"  We propose an extension of the principle of virtual work of mechanics to
+random dynamics of mechanical systems. The total virtual work of the
+interacting forces and inertial forces on every particle of the system is
+calculated by considering the motion of each particle. Then according to the
+principle of Lagrange-d'Alembert for dynamical equilibrium, the vanishing
+ensemble average of the virtual work gives rise to the thermodynamic
+equilibrium state with maximization of thermodynamic entropy. This approach
+establishes a close relationship between the maximum entropy approach for
+statistical mechanics and a fundamental principle of mechanics, and constitutes
+an attempt to give the maximum entropy approach, considered by many as only an
+inference principle based on the subjectivity of probability and entropy, the
+status of fundamental physics law.
+",['fundamental'],True,,
+0704.3354,2007-04-25T12:31:16,"  The purpose of the present work is to treat a new notion related to linear
+dynamics, which can be viewed as a ""localization"" of the notion of
+hypercyclicity. In particular, let $T$ be a bounded linear operator acting on a
+Banach space $X$ and let $x$ be a non-zero vector in $X$ such that for every
+open neighborhood $U\subset X$ of $x$ and every non-empty open set $V\subset X$
+there exists a positive integer $n$ such that $T^{n}U\cap V\neq\emptyset$. In
+this case $T$ will be called a $J$-class operator. We investigate the class of
+operators satisfying the above property and provide various examples. It is
+worthwhile to mention that many results from the theory of hypercyclic
+operators have their analogues in this setting. For example we establish
+results related to the Bourdon-Feldman theorem and we characterize the
+$J$-class weighted shifts. We would also like to stress that even non-separable
+Banach spaces which do not support topologically transitive operators, as for
+example $l^{\infty}(\mathbb{N})$, do admit $J$-class operators.
+",[],False,,
+0704.1747,2007-04-13T12:22:43,"  This paper is devoted to finding solutions of polynomial equations in roots
+of unity. It was conjectured by S. Lang and proved by M. Laurent that all such
+solutions can be described in terms of a finite number of parametric families
+called maximal torsion cosets. We obtain new explicit upper bounds for the
+number of maximal torsion cosets on an algebraic subvariety of the complex
+algebraic $n$-torus ${\mathbb G}_{\rm m}^n$. In contrast to earlier works that
+give the bounds of polynomial growth in the maximum total degree of defining
+polynomials, the proofs of our results are constructive. This allows us to
+obtain a new algorithm for determining maximal torsion cosets on an algebraic
+subvariety of ${\mathbb G}_{\rm m}^n$.
+",[],False,,
+0704.1087,2007-04-09T17:33:20,"  The purpose of this manuscript is to provide a short pedagogical explanation
+why ""quantum collapse"" is not a metaphysical event, by pointing out the analogy
+with a ""classical collapse"" which is associated with the Monty Hall Paradox.
+",[],False,,
+0704.0929,2007-04-09T19:54:16,"  We map noncommutative (NC) U(1) gauge theory on R^d_C X R^{2n}_{NC} to U(N ->
+\infty) Yang-Mills theory on R^d_C, where R^d_C is a d-dimensional commutative
+spacetime while R^{2n}_{NC} is a 2n-dimensional NC space. The resulting U(N)
+Yang-Mills theory on R^d_C is equivalent to that obtained by the dimensional
+reduction of (d+2n)-dimensional U(N) Yang-Mills theory onto R^d_C. We show that
+the gauge-Higgs system (A_\mu,\Phi^a) in the U(N -> \infty) Yang-Mills theory
+on R^d_C leads to an emergent geometry in the (d+2n)-dimensional spacetime
+whose metric was determined by Ward a long time ago. In particular, the
+10-dimensional gravity for d=4 and n=3 corresponds to the emergent geometry
+arising from the 4-dimensional N=4 vector multiplet in the AdS/CFT duality. We
+further elucidate the emergent gravity by showing that the gauge-Higgs system
+(A_\mu,\Phi^a) in half-BPS configurations describes self-dual Einstein gravity.
+",[],False,,
+0704.3052,2007-04-23T18:15:07,"  We find an arc-parameterization of the contour on which an given analytic
+function has constant modulus. This contour is seen to satisfy a differential
+equation which we explicitly give.
+",[],False,,
+0704.1120,2007-04-09T15:58:55,"  Human beings like to believe they are in control of their destiny. This
+ubiquitous trait seems to increase motivation and persistence, and is probably
+evolutionarily adaptive. But how good really is our ability to control? How
+successful is our track record in these areas? There is little understanding of
+when and under what circumstances we may over-estimate or even lose our ability
+to control and optimize outcomes, especially when they are the result of
+aggregations of individual optimization processes. Here, we demonstrate
+analytically using the theory of Markov Chains and by numerical simulations in
+two classes of games, the Minority game and the Parrondo Games, that agents who
+optimize their strategy based on past information actually perform worse than
+non-optimizing agents. In other words, low-entropy (more informative)
+strategies under-perform high-entropy (or random) strategies. This provides a
+precise definition of the ""illusion of control"" in set-ups a priori defined to
+emphasize the importance of optimization.
+",[],False,,
+0704.0645,2007-04-04T20:00:12,"  We report the first scattered light detection of a dusty debris disk
+surrounding the F2V star HD 15115 using the Hubble Space Telescope in the
+optical, and Keck adaptive optics in the near-infrared. The most remarkable
+property of the HD 15115 disk relative to other debris disks is its extreme
+length asymmetry. The east side of the disk is detected to ~315 AU radius,
+whereas the west side of the disk has radius >550 AU. We find a blue optical to
+near-infrared scattered light color relative to the star that indicates grain
+scattering properties similar to the AU Mic debris disk. The existence of a
+large debris disk surrounding HD 15115 adds further evidence for membership in
+the Beta Pic moving group, which was previously argued based on kinematics
+alone. Here we hypothesize that the extreme disk asymmetry is due to dynamical
+perturbations from HIP 12545, an M star 0.5 degrees (0.38 pc) east of HD 15115
+that shares a common proper motion vector, heliocentric distance, galactic
+space velocity, and age.
+",[],False,,
+0705.0769,2007-05-05T22:38:37,"  We present numerical simulations of stellar wind dynamics in the central
+parsec of the Galactic centre, studying in particular the accretion of gas on
+to Sgr A*, the super-massive black hole. Unlike our previous work, here we use
+state-of-the-art observational data on orbits and wind properties of individual
+wind-producing stars. Since wind velocities were revised upwards and non-zero
+eccentricities were considered, our new simulations show fewer clumps of cold
+gas and no conspicuous disc-like structure. The accretion rate is dominated by
+a few close `slow wind stars' v_w < 750 km/s, and is consistent with the Bondi
+estimate, but variable on time-scales of tens to hundreds of years. This
+variability is due to the stochastic in-fall of cold clumps of gas, as in
+earlier simulations, and to the eccentric orbits of stars. The present models
+fail to explain the high luminosity of Sgr A* a few hundred years ago implied
+by Integral observations, but we argue that the accretion of a cold clump with
+a small impact parameter could have caused it. Finally, we show the possibility
+of constraining the total mass-loss rate of the `slow wind stars' using near
+infra-red observations of gas in the central few arcseconds.
+",['state-of-the-art'],True,,
+0704.0503,2007-04-04T13:50:48,"  We find a necessary and sufficient condition for a compact 7-manifold to
+admit a $\tilde G_2$-structure. As a result we find a sufficient condition for
+an open 7-manifold to admit a closed 3-form of $\tilde G_2$-type.
+",[],False,,
+0705.0066,2007-05-01T17:18:19,"  We present the results of a survey of 45 young (<250 Myr), close (<50 pc)
+stars with the Simultaneous Differential Imager (SDI) implemented at the VLT
+and the MMT for the direct detection of extrasolar planets. As part of the
+survey, we observed 54 objects total, of which 45 were close, young stars, 2
+were somewhat more distant (<150 pc), very young (<10 Myr) stars, 3 were stars
+with known radial velocity planets, and 4 were older, very nearby (<20 pc)
+solar analogues. Our SDI devices use a double Wollaston prism and a quad filter
+to take images simultaneously at 3 wavelengths surrounding the 1.62 um methane
+absorption bandhead found in the spectrum of cool brown dwarfs and gas giant
+planets. In our VLT data, we achieved H band contrasts > 10 mag (5 sigma) at a
+separation of 0.5"" from the primary star on 45% of our targets and H band
+contrasts of > 9 mag at a separation of 0.5'' on 80% of our targets. With this
+degree of attenuation, we should be able to image (5sigma detection) a 5
+M_{Jup} planet 15 AU from a 70 Myr K1 star at 15 pc or a 5 M_{Jup} planet at 2
+AU from a 12 Myr M star at 10 pc. We believe that our SDI images are the
+highest contrast astronomical images ever made from ground or space for methane
+rich companions <1'' from their star. For the best 20 of our survey stars, we
+attained 50% 5 sigma completeness for 6-10 M_Jup planets at semi-major axes of
+20-40 AU. Thus, our completeness levels are sufficient to significantly test
+theoretical planet distributions. From our survey null result, we can rule out
+(at the 98% confidence/2.0sigma level) a model planet population using a planet
+distribution where N(a) $\propto$ constant out to a distance of 45 AU (further
+model assumptions discussed within).
+",[],False,,
+0704.0335,2007-04-03T07:30:48,"  We build a sequence of empirical measures on the space D(R_+,R^d) of
+R^d-valued c\`adl\`ag functions on R_+ in order to approximate the law of a
+stationary R^d-valued Markov and Feller process (X_t). We obtain some general
+results of convergence of this sequence. Then, we apply them to Brownian
+diffusions and solutions to L\'evy driven SDE's under some Lyapunov-type
+stability assumptions. As a numerical application of this work, we show that
+this procedure gives an efficient way of option pricing in stochastic
+volatility models.
+",[],False,,
+0705.0686,2007-05-04T17:41:37,"  Measurements of various particle species over an extended momentum range
+provide a sensitive experimental tool for investigating particle production
+mechanisms in hadronic collisions. Comparison of the spectral shapes from
+different collision centralities measured with the STAR detector at RHIC allows
+one to study the interplay of soft and hard particle production for mesons and
+investigate various baryon-meson effects. Systematic studies of identified
+particle spectra for various colliding systems and different incident energies
+provide additional insights toward the interplay between fragmentation and
+non-fragmentation contributions to the particle production. In these
+proceedings we present a systematic study of transverse momentum spectra for
+charged pions, protons and antiprotons from Au+Au and Cu+Cu data at
+sqrt(s_NN)=200 and 62.4 GeV as a function of collision centrality. We compare
+those measurements with p+p and d+Au data, investigating the system effects on
+energy loss.
+",[],False,,
+0704.0488,2007-04-04T02:49:33,"  This work contains the teleparallel version of the stationary axisymmetric
+solutions. We obtain the tetrad and the torsion fields representing these
+solutions. The tensor, vector and axial-vector parts of the torsion tensor are
+evaluated. It is found that the axial-vector has component only along $\rho$
+and $z$ directions. The three possibilities of the axial vector depending on
+the metric function $B$ are discussed. The vector related with spin has also
+been evaluated and the corresponding extra Hamiltonian is furnished. Further,
+we use the teleparallel version of M$\ddot{o}$ller prescription to find the
+energy-momentum distribution of the solutions. It is interesting to note that
+(for $\lambda=1$) energy and momentum densities in teleparallel theory are
+equal to the corresponding quantities in GR plus an additional quantity in
+each, which may become equal under certain conditions. Finally, we discuss the
+two special cases of the stationary axisymmetric solutions.
+",[],False,,
+0704.1965,2007-04-16T09:44:29,"  We investigate the properties of quantum entanglement of two-mode squeezed
+states interacting with linear baths with general gain and loss parameters. By
+explicitly solving for \rho from the master equation, we determine analytical
+expressions of eigenvalues and eigenvectors of \rho^{T_A} (the partial
+transposition of density matrix \rho). In Fock space, \rho^{T_A} is shown to
+maintain a block diagonal structure as the system evolves. In addition, we
+discover that the decoherence induced by the baths would break the degeneracy
+of \rho^{T_A}, and leads to a novel set of eigenvectors for the construction of
+entanglement witness operators. Such eigenvectors are shown to be
+time-independent, which is a signature of robust entanglement of two-mode
+squeezed states in the presence of noise.
+","['novel', 'robust']",True,,
+0704.0395,2007-04-03T14:37:12,"  Motivated by the very recent measurement of the branching ratio of ${B_d^0}
+\to J/\psi \eta$ decay, we calculate the branching ratios of ${B_d}^0 \to
+J/\psi \eta$ and ${B_d}^0 \to J/\Psi \eta'$ decays in the perturbative QCD
+(pQCD) approach. The pQCD predictions for the branching ratios of considered
+decays are: $BR(B_d^0 \to J/\Psi \eta) = (1.96 ^{+9.68}_{-0.65}) \times
+10^{-6}$, which is consistent with the first experimental measurement within
+errors; while $BR(B_d^0 \to J/\Psi \eta') = (1.09 ^{+3.76}_{-0.25}) \times
+10^{-6}$, very similar with $B_d^0 \to \jpsi \eta$ decay and can be tested by
+the forthcoming LHC experiments. The measurements of these decay channels may
+help us to understand the QCD dynamics in the corresponding energy scale,
+especially the reliability of pQCD approach to these kinds of B meson decays.
+",[],False,,
+0705.0844,2007-05-07T03:31:37,"  A hyperbolic 3-simplex reflection group is a Coxeter group arising as a
+lattice in the isometry group of hyperbolic 3-space, with fundamental domain a
+geodesic simplex (possibly with some ideal vertices). The classification of
+these groups is known, and there are exactly 9 cocompact examples, and 23
+non-cocompact examples. We provide a complete computation of the lower
+algebraic K-theory of the integral group ring of all the hyperbolic 3-simplex
+reflection groups.
+",['fundamental'],True,,
+0705.0868,2007-05-07T08:31:04,"  Using scaled-particle theory for binary mixtures of two-dimensional hard
+particles with rotational freedom, we analyse the stability of nematic phases
+and the demixing phase behaviour of a variety of mixtures, focussing on cases
+where at least one of the components consists of hard rectangles or hard
+squares. A pure fluid of hard rectangles may exhibit, aside from the usual
+uniaxial nematic phase, an additional (tetratic) oriented phase, possessing two
+directors, which is the analogue of the biaxial or cubatic phases in three-
+dimensional fluids. There is computer simulation evidence that the tetratic
+phase might be stable with respect to phases with spatial order for rectangles
+with low aspect ratios. As hard rectangles are mixed with other particles not
+possessing stable tetratic order by themselves, the tetratic phase is
+destabilised, via a first- or second-order phase transition, to uniaxial
+nematic or isotropic phases; for hard rectangles of low aspect ratio tetratic
+order persists in a relatively large range of volume fractions. The order of
+these transitions depends on the particle geometry, dimensions and
+thermodynamic conditions of the mixture. The second component of the mixture
+has been chosen to be hard discs or disco-rectangles, the geometry of which is
+different from that of rectangles, leading to packing frustration and demixing
+behaviour, or simply rectangles of different aspect ratio. These mixtures may
+be good candidates for observing thermodynamically stable tetratic phases in
+monolayers of hard particles. Finally, demixing between fluid
+(isotropic--tetratic or tetratic--tetratic) phases is seen to occur in mixtures
+of hard squares of different sizes when the size ratio is sufficiently large.
+",[],False,,
+0704.1758,2007-04-13T13:25:33,"  Axisymmetric equilibria with incompressible flows of arbitrary direction are
+studied in the framework of magnetohydrodynamics under a variety of physically
+relevant side conditions. To this end a set of pertinent non-linear ODEs are
+transformed to quasilinear ones and the respective initial value problem is
+solved numerically with appropriately determined initial values near the
+magnetic axis. Several equilibria are then constructed surface by surface. The
+non field aligned flow results in novel configurations with a single magnetic
+axis, toroidal shell configurations in which the plasma is confined within a
+couple of magnetic surfaces and double shell-like configurations. In addition,
+the flow affects the elongation and triangularity of the magnetic surfaces.
+",['novel'],True,,
+0704.2518,2007-04-19T12:42:39,"  In this paper we derive the generating function of RNA structures with
+pseudoknots. We enumerate all $k$-noncrossing RNA pseudoknot structures
+categorized by their maximal sets of mutually intersecting arcs. In addition we
+enumerate pseudoknot structures over circular RNA. For 3-noncrossing RNA
+structures and RNA secondary structures we present a novel 4-term recursion
+formula and a 2-term recursion, respectively. Furthermore we enumerate for
+arbitrary $k$ all $k$-noncrossing, restricted RNA structures i.e.
+$k$-noncrossing RNA structures without 2-arcs i.e. arcs of the form $(i,i+2)$,
+for $1\le i\le n-2$.
+",['novel'],True,,
+0704.3588,2007-04-26T16:33:55,"  In this paper, a hierarchical cross-layer design approach is proposed to
+increase energy efficiency in ad hoc networks through joint adaptation of
+nodes' transmitting powers and route selection. The design maintains the
+advantages of the classic OSI model, while accounting for the cross-coupling
+between layers, through information sharing. The proposed joint power control
+and routing algorithm is shown to increase significantly the overall energy
+efficiency of the network, at the expense of a moderate increase in complexity.
+Performance enhancement of the joint design using multiuser detection is also
+investigated, and it is shown that the use of multiuser detection can increase
+the capacity of the ad hoc network significantly for a given level of energy
+consumption.
+",[],False,,
+0705.0315,2007-05-02T15:54:55,"  A digraph is $m$-labelled if every arc is labelled by an integer in $\{1,
+\dots,m\}$. Motivated by wavelength assignment for multicasts in optical
+networks, we introduce and study $n$-fibre colourings of labelled digraphs.
+These are colourings of the arcs of $D$ such that at each vertex $v$, and for
+each colour $\alpha$, $in(v,\alpha)+out(v,\alpha)\leq n$ with $in(v,\alpha)$
+the number of arcs coloured $\alpha$ entering $v$ and $out(v,\alpha)$ the
+number of labels $l$ such that there is at least one arc of label $l$ leaving
+$v$ and coloured with $\alpha$. The problem is to find the minimum number of
+colours $\lambda_n(D)$ such that the $m$-labelled digraph $D$ has an $n$-fibre
+colouring. In the particular case when $D$ is $1$-labelled, $\lambda_1(D)$ is
+called the directed star arboricity of $D$, and is denoted by $dst(D)$. We
+first show that $dst(D)\leq 2\Delta^-(D)+1$, and conjecture that if
+$\Delta^-(D)\geq 2$, then $dst(D)\leq 2\Delta^-(D)$. We also prove that for a
+subcubic digraph $D$, then $dst(D)\leq 3$, and that if $\Delta^+(D),
+\Delta^-(D)\leq 2$, then $dst(D)\leq 4$. Finally, we study
+$\lambda_n(m,k)=\max\{\lambda_n(D) \tq D \mbox{is $m$-labelled} \et
+\Delta^-(D)\leq k\}$. We show that if $m\geq n$, then $\ds
+\left\lceil\frac{m}{n}\left\lceil \frac{k}{n}\right\rceil + \frac{k}{n}
+\right\rceil\leq \lambda_n(m,k) \leq\left\lceil\frac{m}{n}\left\lceil
+\frac{k}{n}\right\rceil + \frac{k}{n} \right\rceil + C \frac{m^2\log k}{n}$ for
+some constant $C$. We conjecture that the lower bound should be the right value
+of $\lambda_n(m,k)$.
+",[],False,,
+0705.0968,2007-05-07T18:51:13,"  After the rejection of their comment [arXiv:cond-mat/0609399v1] to our Phys.
+Rev. Lett. {\bf 97}, 100601 (2006), the Authors informed us that an extended
+version of their comment is going to be published in a different journal under
+the direct editorial responsibility of one of them. We then decided to make
+publicly available our formal reply, originally prepared for publication in
+Phys. Rev. Lett.
+",[],False,,
+0704.2102,2007-04-17T06:13:06,"  In this paper we classify compact minimal surfaces in $S^5$ with non-negative
+Gaussian curvature using the notion of a contact angle.
+",[],False,,
+0704.3602,2007-04-26T18:49:46,"  The expansion rate of `Intermediate inflation' lies between the exponential
+and power law expansion but corresponding accelerated expansion does not start
+at the onset of cosmological evolution. Present study of `Intermediate
+inflation' reveals that it admits scaling solution and has got a natural exit
+form it at a later epoch of cosmic evolution, leading to late time
+acceleration. The corresponding scalar field responsible for such feature is
+also found to be a tracker field for both gravity with canonical and some
+non-canonical form of kinetic term. Thus the so called Intermediate inflation
+should be considered as yet another dark energy model with asymptotic de-Sitter
+expansion.
+",[],False,,
+0705.0121,2007-05-01T15:08:46,"  The magnitude of the anisotropic magnetoresistance (AMR) and the longitudinal
+resistance in compressively strained (Ga0.95, Mn0.05)As epilayers were measured
+for the first time down to temperatures as low as 30 mK. Below temperatures of
+3K the conductivity decreases ~ T^1/3 over two orders of magnitude in
+temperature. The conductivity can be well described within the framework of a
+3D scaling theory of Anderson's transition in the presence of spin scattering
+in semiconductors. It is shown that the samples are on the metallic side but
+very close to the metal-insulator transition (MIT). At lowest temperatures a
+decrease in the AMR effect is observed, which is assigned to changes in the
+coupling between the remaining itinerant carriers and the local Mn 5/2-spin
+moments.
+",[],False,,
+0704.0030,2007-03-31T14:14:18,"  We investigate the effect of tuning the phonon energy on the correlation
+effects in models of electron-phonon interactions using DMFT. In the regime
+where itinerant electrons, instantaneous electron-phonon driven correlations
+and static distortions compete on similar energy scales, we find several
+interesting results including (1) A crossover from band to Mott behavior in the
+spectral function, leading to hybrid band/Mott features in the spectral
+function for phonon frequencies slightly larger than the band width. (2) Since
+the optical conductivity depends sensitively on the form of the spectral
+function, we show that such a regime should be observable through the low
+frequency form of the optical conductivity. (3) The resistivity has a double
+kondo peak arrangement
+",[],False,,
+0704.0066,2007-04-01T06:22:38,"  Possible (algebraic) commutation relations in the Lagrangian quantum theory
+of free (scalar, spinor and vector) fields are considered from mathematical
+view-point. As sources of these relations are employed the Heisenberg
+equations/relations for the dynamical variables and a specific condition for
+uniqueness of the operators of the dynamical variables (with respect to some
+class of Lagrangians). The paracommutation relations or some their
+generalizations are pointed as the most general ones that entail the validity
+of all Heisenberg equations. The simultaneous fulfillment of the Heisenberg
+equations and the uniqueness requirement turn to be impossible. This problem is
+solved via a redefinition of the dynamical variables, similar to the normal
+ordering procedure and containing it as a special case. That implies
+corresponding changes in the admissible commutation relations. The introduction
+of the concept of the vacuum makes narrow the class of the possible commutation
+relations; in particular, the mentioned redefinition of the dynamical variables
+is reduced to normal ordering. As a last restriction on that class is imposed
+the requirement for existing of an effective procedure for calculating vacuum
+mean values. The standard bilinear commutation relations are pointed as the
+only known ones that satisfy all of the mentioned conditions and do not
+contradict to the existing data.
+",['effective'],True,,
+0704.0841,2007-04-06T04:30:44,"  Theoretical analysis of interplay between the condensates $<\bar{q}q>$ and
+$<qq>$ in vacuum is generally made by relativistic effective potentials in the
+mean field approximation in 2D, 3D and 4D models with two flavor and $N_c$
+color massless fermions. It is found that in ground states of these models,
+interplay between the two condensates mainly depend on the ratio $G_S/H_S$ for
+2D and 4D case or $G_S/H_P$ for 3D case, where $G_S$, $H_S$ and $H_P$ are
+respectively the coupling constants in a scalar $(\bar{q}q)$, a scalar $(qq)$
+and a pseudoscalar $(qq)$ channel. In ground states of all the models, only
+pure $<\bar{q}q>$ condensates could exist if $G_S/H_S$ or $G_S/H_P$ is bigger
+than the critical value $2/N_c$, the ratio of the color numbers of the fermions
+entering into the condensates $<qq>$ and $<\bar{q}q>$. As $G_S/H_S$ or
+$G_S/H_P$ decreases to the region below $2/N_c$, differences of the models will
+manifest themselves. Depending on different models, and also on $N_c$ in 3D
+model, one will have or have no the coexistence phase of the two condensates,
+besides the pure $<qq>$ condensate phase. The $G_S-H_S$ (or $G_S-H_P$) phase
+diagrams in these models are given. The results also implicate a real
+constraint on two-flavor QCD-analogous NJL model.
+","['critical', 'effective']",True,,
+0704.3909,2007-04-30T09:44:44,"  We have measured the Lambda_b lifetime using the exclusive decay Lambda_b to
+J/psi Lambda, based on 1.2 fb-1 of data collected with the D0 detector during
+2002-2006. From 171 reconstructed Lambda_b decays, where the J/psi and Lambda
+are identified via the decays J/psi to mu+ mu- and Lambda to p pi, we measured
+the Lambda_b lifetime to be tau(Lambda_b) = 1.218(+0.130,-0.115)(stat) +/-
+0.042(syst)ps. We also measured the B0 lifetime in the decay B0 to J/psi(mu+
+mu-)K0_S(pi+ pi-) to be tau(B0) = 1.501(+0.078,-0.074)(stat) +/ -0.050(syst)ps,
+yielding a lifetime ratio of tau(Lambda_b)/tau(B0) = 0.811(+0.096,-0.087)(stat)
++/ -0.034(syst). These measurements are consistent with the current world
+averages and support the shorter lifetime of the Lambda_b with respect to B
+mesons, in contrast to another recent measurement of significant precision.
+",[],False,,
+0704.3776,2007-04-28T04:16:40,"  A computer simulation technique, suited to replicate real adsorption
+experiments, was applied to pure simulated silica in order to gain insight into
+the fractal regime of its surface. The previously reported experimental fractal
+dimension was closely approached and the hitherto uncharted lower limit of
+fractal surface behaviour is reported herein.
+",[],False,,
+0705.0637,2007-05-04T14:54:24,"  A colloidal system of spheres interacting with both a deep and narrow
+attractive potential and a shallow long-ranged barrier exhibits a prepeak in
+the static structure factor. This peak can be related to an additional
+mesoscopic length scale of clusters and/or voids in the system. Simulation
+studies of this system have revealed that it vitrifies upon increasing the
+attraction into a gel-like solid at intermediate densities. The dynamics at the
+mesoscopic length scale corresponding to the prepeak represents the slowest
+mode in the system. Using mode coupling theory with all input directly taken
+from simulations, we reveal the mechanism for glassy arrest in the system at
+40% packing fraction. The effects of the low-q peak and of polydispersity are
+considered in detail. We demonstrate that the local formation of physical bonds
+is the process whose slowing down causes arrest.
+  It remains largely unaffected by the large-scale heterogeneities, and sets
+the clock for the slow cluster mode. Results from mode-coupling theory without
+adjustable parameters agree semi-quantitatively with the local density
+correlators but overestimate the lifetime of the mesoscopic structure (voids).
+",[],False,,
+0704.3164,2007-04-24T11:17:37,"  For non-Abelian tensor gauge fields of the lower rank we have found an
+alternative expression for the field strength tensors, which transform
+homogeneously with respect to the complementary gauge transformations and allow
+us to construct the dual Lagrangian.
+",[],False,,
+0704.2662,2007-04-20T11:06:40,"  In the present paper a plastic-damage model for concrete is discussed. Based
+on the fact that for isotropic materials the elastic trial stress and the
+projected plastic stress states have the same eigenvec-tors, the loading
+surface is formulated in the principal stress space rather than using the
+invariants of stress tensor. The model assumes that the directions of
+orthotropic damage coincide with principal directions of elastic predictor
+stress state (motivated by coaxial rotated crack model). Due to this
+assumption, the load-ing surface and the closest point projection algorithm can
+still be formulated in the principal directions. The evolution of the inelastic
+strain is determined using minimization principle. Damage and plastic parts of
+the inelastic strain are separated using a scalar parameter, which is assumed
+to be stress dependent. The paper also discusses an effective numerical
+implementation. The performance of the model is demonstrated on one
+illustrative example.
+",['effective'],True,,
+0705.0617,2007-05-04T12:52:21,"  We use strongly coupled lattice QED with two flavors of massless staggered
+fermions to model the physics of pions in two-flavor massless QCD. Our model
+has the right chiral symmetries and can be studied efficiently with cluster
+algorithms. In particular we can tune the strength of the QCD anomaly and thus
+study its effects on the chiral phase transition. Our study confirms the widely
+accepted view point that the chiral phase transition is first order in the
+absence of the anomaly. Turning on the anomaly weakens the transition and turns
+it second order at a critical anomaly strength. The anomaly strength at the
+tricritical point is characterized using $r = (M_{\eta'}-M_{\pi})/\rho_{\eta'}$
+where $M_{\eta'}, M_{\pi}$ are the screening masses of the anomalous and
+regular pions and $\rho_{\eta'}$ is the mass-scale that governs the low energy
+fluctuations of the anomalous symmetry. We estimate that $r \sim 7 $ in our
+model. This suggests that a strong anomaly at the two-flavor QCD chiral phase
+transition is necessary to wash out the first order transition.
+",['critical'],True,,
+0705.0630,2007-05-04T14:36:12,"  The thermal radiation from an isolated finite-length carbon nanotube (CNT) is
+theoretically investigated both in near- and far-field zones. The formation of
+the discrete spectrum in metallic CNTs in the terahertz range is demonstrated
+due to the reflection of strongly slowed-down surface-plasmon modes from CNT
+ends. The effect does not appear in semiconductor CNTs. The concept of CNT as a
+thermal nanoantenna is proposed.
+",[],False,,
+0704.2454,2007-04-19T03:20:02,"  Surviving in a diverse environment requires corresponding organism responses.
+At the cellular level, such adjustment relies on the transcription factors
+(TFs) which must rapidly find their target sequences amidst a vast amount of
+non-relevant sequences on DNA molecules. Whether these transcription factors
+locate their target sites through a 1D or 3D pathway is still a matter of
+speculation. It has been suggested that the optimum search time is when the
+protein equally shares its search time between 1D and 3D diffusions. In this
+paper, we study the above problem using a Monte Carlo simulation by considering
+a very simple physical model. A 1D strip, representing a DNA, with a number of
+low affinity sites, corresponding to non-target sites, and high affinity sites,
+corresponding to target sites, is considered and later extended to a 2D strip.
+We study the 1D and 3D exploration pathways, and combinations of the two modes
+by considering three different types of molecules: a walker that randomly walks
+along the strip with no dissociation; a jumper that represents dissociation and
+then re-association of a TF with the strip at later time at a distant site; and
+a hopper that is similar to the jumper but it dissociates and then
+re-associates at a faster rate than the jumper. We analyze the final
+probability distribution of molecules for each case and find that TFs can
+locate their targets fast enough even if they spend 15% of their search time
+diffusing freely in the solution. This indeed agrees with recent experimental
+results obtained by Elf et al. 2007 and is in contrast with theoretical
+expectation.
+",[],False,,
+0704.2849,2007-04-21T20:18:28,"  We prove that if $K$ is a compact subset of an affine variety O = P^n - D
+(where D is a projective hypersuface), and if K is a compact subset of a closed
+analytic subvariety V \subset O, then the projective hull K^ of K has the
+property that K^ \cap O is contained in V. If V is smooth and 1-dimensional,
+then K^ \cap O is also closed in O. The result has applications to graphs in
+C^2 of functions in the disk algebra.
+",[],False,,
+0704.1147,2007-04-09T20:17:39,"  I discuss several aspects of information theory and its relationship to
+physics and neuroscience. The unifying thread of this somewhat chaotic essay is
+the concept of Kolmogorov or algorithmic complexity (Kolmogorov Complexity, for
+short). I argue that it is natural to interpret cognition as the art of finding
+algorithms that apprach the Solomonoff-Kolmogorov-Chaitin (algorithmic)
+Complexity limit with appropriate tradeoffs. In addition, I claim that what we
+call the universe is an interpreted abstraction--a mental construct--based on
+the observed coherence between multiple sensory input streams and our own
+interactions. Hence, the notion of Universe is itself a model.
+",[],False,,
+0704.3081,2007-04-23T20:11:08,"  A spherically symmetrical ultra-relativistic blast wave is not an attractor
+of a generic asymmetric explosion. Spherical symmetry is reached only by the
+time the blast wave slows down to non-relativistic velocities, when the
+Sedov-Taylor-von Neumann attractor solution sets in. We show however, that a
+directed relativistic explosion, with the explosion momentum close to the
+explosion energy, produces a blast wave with a universal intermediate
+asymptotic -- a selfsimilar directed ultra-relativistic blast wave. This
+universality might be of interest for the astrophysics of gamma-ray burst
+afterglows.
+",[],False,,
+0704.1106,2007-04-09T13:56:36,"  In this article, we calculate the masses and residues of the heavy baryons
+$\Omega_c^*(css)$ and $\Omega_b^*(bss)$ with spin-parity ${3/2}^+$ with the QCD
+sum rules. The numerical values are compatible with experimental data and other
+theoretical estimations.
+",[],False,,
+0704.0170,2007-04-02T11:12:08,"  The sequence of phase transitions and the symmetry of in particular the low
+temperature incommensurate and spin-Peierls phases of the quasi one-dimensional
+inorganic spin-Peierls system TiOX (TiOBr and TiOCl) have been studied using
+inelastic light scattering experiments. The anomalous first-order character of
+the transition to the spin-Peierls phase is found to be a consequence of the
+different symmetries of the incommensurate and spin-Peierls (P$2_{1}/m$)
+phases.
+  The pressure dependence of the lowest transition temperature strongly
+suggests that magnetic interchain interactions play an important role in the
+formation of the spin-Peierls and the incommensurate phases. Finally, a
+comparison of Raman data on VOCl to the TiOX spectra shows that the high energy
+scattering observed previously has a phononic origin.
+",['important'],True,,
+0704.1673,2007-04-13T19:06:19,"  This paper derives an explicit formula for Branson's Q-curvature in
+even-dimensional conformal geometry. The ingredients in the formula come from
+the Poincare metric in one higher dimension; hence the formula is called
+holographic. When specialized to the conformally flat case, the holographic
+formula expresses Q-curvature as a multiple of the Pfaffian and the divergence
+of a natural one-form. The paper also outlines the relation between holographic
+formulae for Q-curvature and a new theory of conformally covariant families of
+differential operators due to the second author.
+",[],False,,
+0704.2573,2007-04-19T17:51:23,"  We present estimates of the N-point galaxy, area-averaged, angular
+correlation functions $\bar{\omega}_{N}$($\theta$) for $N$ = 2,...,7 for
+galaxies from the fifth data release of the Sloan Digital Sky Survey. Our
+parent sample is selected from galaxies with $18 \leq r < 21$, and is the
+largest ever used to study higher-order correlations. We subdivide this parent
+sample into two volume limited samples using photometric redshifts, and these
+two samples are further subdivided by magnitude, redshift, and color (producing
+early- and late-type galaxy samples) to determine the dependence of
+$\bar{\omega}_{N}$($\theta$) on luminosity, redshift, and galaxy-type. We
+measure $\bar{\omega}_{N}$($\theta$) using oversampling techniques and use them
+to calculate the projected, $s_{N}$. Using models derived from theoretical
+power-spectra and perturbation theory, we measure the bias parameters $b_1$ and
+$c_2$, finding that the large differences in both bias parameters ($b_1$ and
+$c_2$) between early- and late-type galaxies are robust against changes in
+redshift, luminosity, and $\sigma_8$, and that both terms are consistently
+smaller for late-type galaxies. By directly comparing their higher-order
+correlation measurements, we find large differences in the clustering of
+late-type galaxies at redshifts lower than 0.3 and those at redshifts higher
+than 0.3, both at large scales ($c_2$ is larger by $\sim0.5$ at $z > 0.3$) and
+small scales (large amplitudes are measured at small scales only for $z > 0.3$,
+suggesting much more merger driven star formation at $z > 0.3$). Finally, our
+measurements of $c_2$ suggest both that $\sigma_8 < 0.8$ and $c_2$ is negative.
+",['robust'],True,,
+0704.2380,2007-04-18T16:23:19,"  We determine sufficient conditions on the volatility coefficient of Musiela's
+stochastic partial differential equation driven by an infinite dimensional
+L{\'e}vy process so that it admits a unique local mild solution in spaces of
+functions whose first derivative is square integrable with respect to a weight.
+",['unique'],True,,
+0705.0396,2007-05-03T01:07:47,"  We identify the class of f(R) dark energy models which have a viable
+cosmology, i.e. a matter dominated epoch followed by a late-time acceleration.
+The deviation from a LambdaCDM model (f=R-Lambda) is quantified by the function
+m=Rf_{,RR}/f_{,R}. The matter epoch corresponds to m(r=-1) simeq +0 (where
+r=-Rf_{,R}/f) while the accelerated attractor exists in the region 0<m<1. We
+find that the equation of state w_DE of all such ``viable'' f(R) models
+exhibits two features: w_DE diverges at some redshift z_{c} and crosses the
+cosmological constant boundary (``phantom crossing'') at a redshift z_{b}
+smaller than z_{c}. Using the observational data of Supernova Ia and Cosmic
+Microwave Background, we obtain the constraint m<O(0.1) and we find that the
+phantom crossing could occur at z_{b}>1, i.e. within reach of observations. If
+we add local gravity constraints, the bound on m becomes very stringent, with m
+several orders of magnitude smaller than unity in the region whose density is
+much larger than the present cosmological density. The representative models
+that satisfy both cosmological and local gravity constraints take the
+asymptotic form m(r)=C(-r-1)^p with p>1 as r approaches -1.
+",[],False,,
+0705.0257,2007-05-02T11:39:09,"  We show theoretically that graphene, which exhibits a massless Dirac like
+spectrum for its electrons, can exhibit unconventional Kondo effect that can be
+tuned by an experimentally controllable applied gate voltage. We demonstrate
+the presence of a finite critical Kondo coupling strength in neutral graphene.
+We discuss the possibility of multichannel Kondo effect in this system which
+might lead to a non-Fermi liquid like ground state and provide a discussion of
+possible experimental realization of Kondo phenomenon in graphene.
+",['critical'],True,,
+0704.3865,2007-04-30T00:30:58,"  Multicriticality of the gonihedric model in 2+1 dimensions is investigated
+numerically. The gonihedric model is a fully frustrated Ising magnet with the
+finely tuned plaquette-type (four-body and plaquette-diagonal) interactions,
+which cancel out the domain-wall surface tension. Because the
+quantum-mechanical fluctuation along the imaginary-time direction is simply
+ferromagnetic, the criticality of the (2+1)-dimensional gonihedric model should
+be an anisotropic one; that is, the respective critical indices of real-space
+(\perp) and imaginary-time (\parallel) sectors do not coincide. Extending the
+parameter space to control the domain-wall surface tension, we analyze the
+criticality in terms of the crossover (multicritical) scaling theory. By means
+of the numerical diagonalization for the clusters with N\le 28 spins, we
+obtained the correlation-length critical indices
+(\nu_\perp,\nu_\parallel)=(0.45(10),1.04(27)), and the crossover exponent
+\phi=0.7(2). Our results are comparable to
+(\nu_{\perp},\nu_{\parallel})=(0.482,1.230), and \phi=0.688 obtained by Diehl
+and Shpot for the (d,m)=(3,2) Lifshitz point with the \epsilon-expansion method
+up to O(\epsilon^2).
+",['critical'],True,,
+0704.0024,2007-03-31T11:44:22,"  The formation of quasi-2D spin-wave waveforms in longitudinally magnetized
+stripes of ferrimagnetic film was observed by using time- and space-resolved
+Brillouin light scattering technique. In the linear regime it was found that
+the confinement decreases the amplitude of dynamic magnetization near the
+lateral stripe edges. Thus, the so-called effective dipolar pinning of dynamic
+magnetization takes place at the edges.
+  In the nonlinear regime a new stable spin wave packet propagating along a
+waveguide structure, for which both transversal instability and interaction
+with the side walls of the waveguide are important was observed. The
+experiments and a numerical simulation of the pulse evolution show that the
+shape of the formed waveforms and their behavior are strongly influenced by the
+confinement.
+","['important', 'effective']",True,,
+0704.2636,2007-04-20T04:13:37,"  The magnetic field in an accretion disk is estimated assuming that all of the
+angular momentum within prescribed accretion disk radii is removed by a jet.
+The magnetic field estimated at the base of the jet is extrapolated to the
+blazar emission region using a model for a relativistic axisymmetric jet
+combined with some simplifying assumptions based on the relativistic nature of
+the flow. The extrapolated magnetic field is compared with estimates based upon
+the synchrotron and inverse Compton emission from three blazars, MKN 501, MKN
+421 and PKS 2155-304. The magnetic fields evaluated from pure synchrotron self-
+Compton models are inconsistent with the magnetic fields extrapolated in this
+way. However, in two cases inverse Compton models in which a substantial part
+of the soft photon field is generated locally agree well, mainly because these
+models imply magnetic field strengths which are closer to being consistent with
+Poynting flux dominated jets. This comparison is based on estimating the mass
+accretion rate from the jet energy flux. Further comparisons along these lines
+will be facilitated by independent estimates of the mass accretion rate in
+blazars and by more detailed models for jet propagation near the black hole.
+",[],False,,
+0704.3343,2007-04-25T11:11:05,"  We consider Z_2-symmetric braneworlds arising from 5-sphere compactifications
+with 5-form flux in type IIB supergravity. This Kaluza-Klein reduction produces
+a D=5 theory which supports 1/2-supersymmetric Z_2-symmetric domain-wall
+solutions. However, upon lifting such solutions back to D=10, one finds that
+supersymmetry is broken by 5-sphere Kaluza-Klein effects. This happens owing to
+the action on the Killing spinor of the Z_2 \subset SO(1,9) symmetry, which
+requires an orientation-reversing transformation in the 5-sphere directions
+together with the flip of the orbifold coordinate. We study the consequences of
+this supersymmetry breaking for the masses of fermion fluctuation modes about
+the brane background and find a natural two-scale hierarchy: some bulk modes
+have characteristic masses of order 1/L_5 but other modes more closely
+associated to the branes have an additional factor exp(-\rho/L_5), where L_5 is
+the AdS_5 length parameter and \rho is the orbifold size.
+",[],False,,
+0704.2218,2007-04-17T19:56:29,"  We study BPS non-abelian semilocal vortices in U(Nc) gauge theory with Nf
+flavors, Nf > Nc, in the Higgs phase. The moduli space for arbitrary winding
+number is described using the moduli matrix formalism. We find a relation
+between the moduli spaces of the semilocal vortices in a Seiberg-like dual
+pairs of theories, U(Nc) and U(Nf-Nc). They are two alternative regularizations
+of a ""parent"" non-Hausdorff space, which tend to the same moduli space of
+sigma-model lumps in the infinite gauge coupling limits. We examine the
+normalizability of the zero-modes and find the somewhat surprising phenomenon
+that the number of normalizable zero-modes, dynamical fields in the effective
+action, depends on the point of the moduli space we are considering. We find,
+in the lump limit, an effective action on the vortex worldsheet, which we
+compare to that found by Shifman and Yung.
+",['effective'],True,,
+0704.3685,2007-04-27T14:48:43,"  Flow-induced instabilities are relevant for the storage and dynamics of
+magnetic fields in stellar convection zones and possibly also in other
+astrophysical contexts. We continue the study started in the first paper of
+this series by considering the stability properties of longitudinal flows along
+magnetic flux tubes. A linear stability analysis was carried out to determine
+criteria for the onset of instability in the framework of the approximation of
+thin magnetic flux tubes. In the non-dissipative case, we find Kelvin-Helmholtz
+instability for flow velocities exceeding a critical speed that depends on the
+Alfv{\'e}n speed and on the ratio of the internal and external densities.
+Inclusion of a friction term proportional to the relative transverse velocity
+leads to a friction-driven instability connected with backward (or negative
+energy) waves. We discuss the physical nature of this instability. In the case
+of a stratified external medium, the Kelvin-Helmholtz instability and the
+friction-driven instability can set in for flow speeds significantly lower than
+the Alfv{\'e}n speed. Dissipative effects can excite flow-driven instability
+below the thresholds for the Kelvin-Helmholtz and the undulatory (Parker-type)
+instabilities. This may be important for magnetic flux storage in stellar
+convection zones and for the stability of astrophysical jets.
+","['important', 'critical']",True,,
+0705.0726,2007-05-05T05:05:22,"  B-band light-curve rise times for eight unusually well-observed nearby Type
+Ia supernovae (SNe) are fitted by a newly developed template-building
+algorithm, using light-curve functions that are smooth, flexible, and free of
+potential bias from externally derived templates and other prior assumptions.
+  From the available literature, photometric BVRI data collected over many
+months, including the earliest points, are reconciled, combined, and fitted to
+a unique time of explosion for each SN. On average, after they are corrected
+for light-curve decline rate, three SNe rise in 18.81 +- 0.36 days, while five
+SNe rise in 16.64 +- 0.21 days. If all eight SNe are sampled from a single
+parent population (a hypothesis not favored by statistical tests), the rms
+intrinsic scatter of the decline-rate-corrected SN rise time is 0.96 +0.52
+-0.25 days -- a first measurement of this dispersion. The corresponding global
+mean rise time is 17.44 +- 0.39 days, where the uncertainty is dominated by
+intrinsic variance. This value is ~2 days shorter than two published averages
+that nominally are twice as precise, though also based on small samples. When
+comparing high-z to low-z SN luminosities for determining cosmological
+parameters, bias can be introduced by use of a light-curve template with an
+unrealistic rise time. If the period over which light curves are sampled
+depends on z in a manner typical of current search and measurement strategies,
+a two-day discrepancy in template rise time can bias the luminosity comparison
+by ~0.03 magnitudes.
+",['unique'],True,,
+0704.1910,2007-04-15T18:00:07,"  Hundreds of substellar companions to solar-type stars will be discovered with
+the Kepler satellite. Kepler's extreme photometric precision gives access to
+low-amplitude stellar variability contributed by a variety of physical
+processes. We discuss in detail the periodic flux modulations arising from the
+tidal force on the star due to a substellar companion. An analytic expression
+for the variability is derived in the equilibrium-tide approximation. We
+demonstrate analytically and through numerical solutions of the linear,
+nonadiabatic stellar oscillation equations that the equilibrium-tide formula
+works extremely well for stars of mass <1.4 Msun with thick surface convection
+zones. More massive stars with largely radiative envelopes do not conform to
+the equilibrium-tide approximation and can exhibit flux variations $\ga$10
+times larger than naive estimates. Over the full range of stellar masses
+considered, we treat the oscillatory response of the convection zone by
+adapting a prescription that A. J. Brickhill developed for pulsating white
+dwarfs. Compared to other sources of periodic variability, the ellipsoidal
+lightcurve has a distinct dependence on time and system parameters. We suggest
+that ellipsoidal oscillations induced by giant planets may be detectable from
+as many as ~100 of the 10^5 Kepler target stars. (Abridged)
+",[],False,,
+0704.0085,2007-04-01T12:55:02,"  We discuss a universality property of any covariant field theory in
+space-time expanded around pp-wave backgrounds. According to this property the
+space-time lagrangian density evaluated on a restricted set of field
+configurations, called universal sector, turns out to be same around all the
+pp-waves, even off-shell, with same transverse space and same profiles for the
+background scalars. In this paper we restrict our discussion to tensorial
+fields only. In the context of bosonic string theory we consider on-shell
+pp-waves and argue that universality requires the existence of a universal
+sector of world-sheet operators whose correlation functions are insensitive to
+the pp-wave nature of the metric and the background gauge flux. Such results
+can also be reproduced using the world-sheet conformal field theory. We also
+study such pp-waves in non-polynomial closed string field theory (CSFT). In
+particular, we argue that for an off-shell pp-wave ansatz with flat transverse
+space and dilaton independent of transverse coordinates the field redefinition
+relating the low energy effective field theory and CSFT with all the massive
+modes integrated out is at most quadratic in fields. Because of this
+simplification it is expected that the off-shell pp-waves can be identified on
+the two sides. Furthermore, given the massless pp-wave field configurations, an
+iterative method for computing the higher massive modes using the CSFT
+equations of motion has been discussed. All our bosonic string theory analyses
+can be generalised to the common Neveu-Schwarz sector of superstrings.
+",['effective'],True,,
+0704.0229,2007-04-02T16:41:38,"  This article belongs to a series on geometric complexity theory (GCT), an
+approach to the P vs. NP and related problems through algebraic geometry and
+representation theory. The basic principle behind this approach is called the
+flip. In essence, it reduces the negative hypothesis in complexity theory (the
+lower bound problems), such as the P vs. NP problem in characteristic zero, to
+the positive hypothesis in complexity theory (the upper bound problems):
+specifically, to showing that the problems of deciding nonvanishing of the
+fundamental structural constants in representation theory and algebraic
+geometry, such as the well known plethysm constants--or rather certain relaxed
+forms of these decision probelms--belong to the complexity class P. In this
+article, we suggest a plan for implementing the flip, i.e., for showing that
+these relaxed decision problems belong to P. This is based on the reduction of
+the preceding complexity-theoretic positive hypotheses to mathematical
+positivity hypotheses: specifically, to showing that there exist positive
+formulae--i.e. formulae with nonnegative coefficients--for the structural
+constants under consideration and certain functions associated with them. These
+turn out be intimately related to the similar positivity properties of the
+Kazhdan-Lusztig polynomials and the multiplicative structural constants of the
+canonical (global crystal) bases in the theory of Drinfeld-Jimbo quantum
+groups. The known proofs of these positivity properties depend on the Riemann
+hypothesis over finite fields and the related results. Thus the reduction here,
+in conjunction with the flip, in essence, says that the validity of the P vs.
+NP conjecture in characteristic zero is intimately linked to the Riemann
+hypothesis over finite fields and related problems.
+",['fundamental'],True,,
+0704.0298,2007-04-03T19:01:44,"  For an arbitrary operator A on a Banach space X which is a generator of
+C_0-group with certain growth condition at the infinity, the direct theorems on
+connection between the smoothness degree of a vector $x\in X$ with respect to
+the operator A, the order of convergence to zero of the best approximation of x
+by exponential type entire vectors for the operator A, and the k-module of
+continuity are given. Obtained results allows to acquire Jackson-type
+inequalities in many classic spaces of periodic functions and weighted $L_p$
+spaces.
+",[],False,,
+0704.1004,2007-04-07T21:46:32,"  We introduce a procedure developed by the ``Teramo Stellar Populations
+Tools'' group (Teramo-SPoT), specifically optimized to obtain realistic
+simulations of CCD images of elliptical galaxies.
+  Particular attention is devoted to include the Surface Brightness Fluctuation
+(SBF) signal observed in ellipticals and to simulate the Globular Cluster (GC)
+system in the galaxy, and the distribution of background galaxies present in
+real CCD frames. In addition to the physical properties of the simulated
+objects - galaxy distance and brightness profile, luminosity function of GC and
+background galaxies, etc. - the tool presented allows the user to set some of
+the main instrumental properties - FoV, zero point magnitude, exposure time,
+etc.
+",[],False,,
+0704.2141,2007-04-17T12:14:49,"  In this paper we consider stationary force-free magnetosphere of an aligned
+rotator when plasma in the open field line region rotates differentially due to
+presence of a zone with the accelerating electric field in the polar cap of
+pulsar. We study the impact of differential rotation on the current density
+distribution in the magnetosphere. Using split-monopole approximation we obtain
+analytical expressions for physical parameters of differentially rotating
+magnetosphere. We find the range of admitted current density distributions
+under the requirement that the potential drop in the polar cap is less than the
+vacuum potential drop. We show that the current density distribution could
+deviate significantly from the ``classical'' Michel distribution and could be
+made almost constant over the polar cap even when the potential drop in the
+accelerating zone is of the order of 10 per cents of the vacuum potential drop.
+We argue that differential rotation of the open magnetic field lines could play
+an important role in adjusting between the magnetosphere and the polar cap
+cascade zone and could affect the value of pulsar breaking index.
+",['important'],True,,
+0704.0714,2007-04-05T12:15:17,"  We consider maximum solution $g(t)$, $t\in [0, +\infty)$, to the normalized
+Ricci flow. Among other things, we prove that, if $(M, \omega) $ is a smooth
+compact symplectic 4-manifold such that $b_2^+(M)>1$ and let
+$g(t),t\in[0,\infty)$, be a solution to (1.3) on $M$ whose Ricci curvature
+satisfies that $|\text{Ric}(g(t))|\leq 3$ and additionally $\chi(M)=3 \tau
+(M)>0$, then there exists an $m\in \mathbb{N}$, and a sequence of points
+$\{x_{j,k}\in M\}$, $j=1, ..., m$, satisfying that, by passing to a
+subsequence, $$(M, g(t_{k}+t), x_{1,k},..., x_{m,k})
+\stackrel{d_{GH}}\longrightarrow (\coprod_{j=1}^m N_j, g_{\infty},
+x_{1,\infty}, ...,, x_{m,\infty}),$$ $t\in [0, \infty)$, in the $m$-pointed
+Gromov-Hausdorff sense for any sequence $t_{k}\longrightarrow \infty$, where
+$(N_{j}, g_{\infty})$, $j=1,..., m$, are complete complex hyperbolic orbifolds
+of complex dimension 2 with at most finitely many isolated orbifold points.
+Moreover, the convergence is $C^{\infty}$ in the non-singular part of
+$\coprod_1^m N_{j}$ and
+$\text{Vol}_{g_{0}}(M)=\sum_{j=1}^{m}\text{Vol}_{g_{\infty}}(N_{j})$, where
+$\chi(M)$ (resp. $\tau(M)$) is the Euler characteristic (resp. signature) of
+$M$.
+",[],False,,
+0704.2804,2007-04-20T23:18:14,"  It has been shown recently by Kapustin and Tomasiello that the mathematical
+notion of Hamiltonian actions on twisted generalized K\""ahler manifolds is in
+perfect agreement with the physical notion of general $(2,2)$ gauged sigma
+models with three-form fluxes. In this article, we study the twisted
+equivariant cohomology theory of Hamiltonian actions on $H$-twisted generalized
+complex manifolds. If the manifold satisfies the
+$\bar{\partial}\partial$-lemma, we establish the equivariant formality theorem.
+If in addition, the manifold satisfies the generalized K\""ahler condition, we
+prove the Kirwan injectivity in this setting. We then consider the Hamiltonian
+action of a torus on an $H$-twisted generalized Calabi-Yau manifold and extend
+to this case the Duistermaat-Heckman theorem for the push-forward measure.
+  As a side result, we show in this paper that the generalized K\""ahler
+quotient of a generalized K\""ahler vector space can never have a
+(cohomologically) non-trivial twisting. This gives a negative answer to a
+question asked by physicists whether one can construct $(2,2)$ gauged linear
+sigma models with non-trivial fluxes.
+",[],False,,
+0704.2530,2007-04-19T13:23:00,"  We introduce a new method of calculating intersections on \bar{M}_{g,n},
+using localization of equivariant cohomology. As an application, we give a
+proof of Mirzakhani's recursion relation for calculating intersections of mixed
+psi and kappa_1 classes.
+",[],False,,
+0704.3755,2007-04-27T22:13:16,"  To enlighten the nature of the order-disorder and order-order transitions in
+block copolymer melts confined in narrow capillaries we analyze peculiarities
+of the conventional Landau weak crystallization theory of systems confined to
+cylindrical geometry. This phenomenological approach provides a quantitative
+classification of the cylindrical ordered morphologies by expansion of the
+order parameter spatial distribution into the eigenfunctions of the Laplace
+operator. The symmetry of the resulting ordered morphologies is shown to
+strongly depend both on the boundary conditions (wall preference) and the ratio
+of the cylinder radius and the wave length of the critical order parameter
+fluctuations, which determine the bulk ordering of the system under
+consideration. In particular, occurrence of the helical morphologies is a
+rather general consequence of the imposed cylindrical symmetry for narrow
+enough capillaries. We discuss also the ODT and OOT involving some other
+simplest morphologies. The presented results are relevant also to other
+ordering systems as charge-density waves appearing under addition of an ionic
+solute to a solvent in its critical region, weakly charged polyelectrolyte
+solutions in poor solvent, microemulsions etc.
+",['critical'],True,,
+0704.3324,2007-04-25T15:59:53,"  There exist methods for determining effective conservative interactions in
+coarse grained particle based mesoscopic simulations. The resulting models can
+be used to capture thermal equilibrium behavior, but in the model system we
+study do not correctly represent transport properties. In this article we
+suggest the use of force covariance to determine the full functional form of
+dissipative and stochastic interactions. We show that a combination of the
+radial distribution function and a force covariance function can be used to
+determine all interactions in dissipative particle dynamics. Furthermore we use
+the method to test if the effective interactions in dissipative particle
+dynamics (DPD) can be adjusted to produce a force covariance consistent with a
+projection of a microscopic Lennard-Jones simulation. The results indicate that
+the DPD ansatz may not be consistent with the underlying microscopic dynamics.
+We discuss how this result relates to theoretical studies reported in the
+literature.
+",['effective'],True,,
+0704.3184,2007-04-24T13:01:59,"  The charged and spinning lightlike solutions are obtained in the Kerr-Schild
+formalism. In particular, one of them may be considered as an ultrarelativistic
+boost of the Kerr-Newman solution along the direction of angular momentum. The
+Kerr singular ring disappears, however, there remains a finite parameter $a$
+which determines spin by the Kerr relation $J=ma$. By $J=\hbar$, the parameter
+$a$ is de Broglie wavelength of the corresponding photon. Electromagnetic field
+is aligned to the Kerr null congruence. Some of the presented solutions contain
+singular beam pulse (pp-strings) like the considered recently `gyratons'.
+",[],False,,
+0705.0183,2007-05-01T21:41:06,"  We consider normalizers of an irreducible inclusion $N\subseteq M$ of
+$\mathrm{II}_1$ factors. In the infinite index setting an inclusion
+$uNu^*\subseteq N$ can be strict, forcing us to also investigate the semigroup
+of one-sided normalizers. We relate these normalizers of $N$ in $M$ to
+projections in the basic construction and show that every trace one projection
+in the relative commutant $N'\cap < M,e_N>$ is of the form $u^*e_Nu$ for some
+unitary $u\in M$ with $uNu^*\subseteq N$. This enables us to identify the
+normalizers and the algebras they generate in several situations. In particular
+each normalizer of a tensor product of irreducible subfactors is a tensor
+product of normalizers modulo a unitary. We also examine normalizers of
+irreducible subfactors arising from subgroup--group inclusions $H\subseteq G$.
+Here the normalizers are the normalizing group elements modulo a unitary from
+$L(H)$. We are also able to identify the finite trace $L(H)$-bimodules in
+$\ell^2(G)$ as double cosets which are also finite unions of left cosets.
+",[],False,,
+0704.1618,2007-04-12T17:03:03,"  I apply a two-step density-matrix renormalization group method to the
+anisotropic two-dimensional Hubbard model. As a prelude to this study, I
+compare the numerical results to the exact one for the tight-binding model. I
+find a ground-state energy which agrees with the exact value up to four digits
+for systems as large as $24 \times 25$. I then apply the method to the
+interacting case. I find that for strong Hubbard interaction, the ground-state
+is dominated by magnetic correlations.
+  These correlations are robust even in the presence of strong frustration.
+Interchain pair tunneling is negligible in the singlet and triplet channels and
+it is not enhanced by frustration. For weak Hubbard couplings, interchain
+non-local singlet pair tunneling is enhanced and magnetic correlations are
+strongly reduced. This suggests a possible superconductive ground state.
+",['robust'],True,,
+0704.3027,2007-04-23T15:17:25,"  We demonstrate a scheme for controlling a large quantum system by acting on a
+small subsystem only. The local control is mediated to the larger system by
+some fixed coupling Hamiltonian. The scheme allows to transfer arbitrary and
+unknown quantum states from a memory on the large system (``upload access'') as
+well as the inverse (``download access''). We study sufficient conditions of
+the coupling Hamiltonian and give lower bounds on the fidelities for
+downloading and uploading.
+",[],False,,
+0704.1416,2007-04-11T14:56:49,"  We study a three dimensional Z(3)-symmetric effective theory of high
+temperature QCD. The exact lattice-continuum relations, needed in order to
+perform lattice simulations with physical parameters, are computed to order
+O(a^0) in lattice perturbation theory. Lattice simulations are performed to
+determine the phase structure of a subset of the parameter space.
+",['effective'],True,,
+0704.0766,2007-04-05T17:26:34,"  We present a local interpretation of what is usually considered to be a
+nonlocal de Broglie-Bohm trajectory prescription for an entangled singlet state
+of massive particles. After reviewing various meanings of the term
+``nonlocal'', we show that by using appropriately retarded wavefunctions (i.e.,
+the locality loophole) this local model can violate Bell's inequality, without
+making any appeal to detector inefficiencies.
+  We analyze a possible experimental configuration appropriate to massive
+two-particle singlet wavefunctions and find that as long as the particles are
+not ultra-relativistic, a locality loophole exists and Dirac wave(s) can
+propagate from Alice or Bob's changing magnetic field, through space, to the
+other detector, arriving before the particle and thereby allowing a local
+interpretation to the 2-particle de Broglie-Bohm trajectories.
+  We also propose a physical effect due to changing magnetic fields in a
+Stern-Gerlach EPR setup that will throw away events and create a detector
+loophole in otherwise perfectly efficient detectors, an effect that is only
+significant for near-luminal particles that might otherwise close the locality
+loophole.
+",[],False,,
+0704.0658,2007-04-04T22:04:07,"  A theory of collective states in a magnetically quantized two-dimensional
+electron gas (2DEG) with half-filled Landau level (quantized Hall ferromagnet)
+in the presence of magnetic 3d impurities is developed. The spectrum of bound
+and delocalized spin-excitons as well as the renormalization of Zeeman
+splitting of the impurity 3d levels due to the indirect exchange interaction
+with the 2DEG are studied for the specific case of n-type GaAs doped with Mn
+where the Lande` g-factors of impurity and 2DEG have opposite signs. If the
+sign of the 2DEG g-factor is changed due to external influences, then impurity
+related transitions to new ground state phases, presenting various spin-flip
+and skyrmion-like textures, are possible. Conditions for existence of these
+phases are discussed. PACS: 73.43.Lp, 73.21.Fg, 72.15.Rn
+",[],False,,
+0705.0799,2007-05-07T08:46:32,"  The phonon dynamics in a one dimensional Heisenberg spin chain coupled to
+finite-frequency bond phonons is studied. We present the first detailed phonon
+spectra for these systems using Quantum Monte Carlo. The quantum phase
+transition is dominated by a central peak, yet the renormalisation of the main
+phonon branch depends strongly on the bare phonon frequency omega_0. The main
+branch remains largely unaffected at omega_0 \gsim J, but it softens completely
+when omega_0 is low enough. This is an unusual scenario for a structural phase
+transition and was observable only on sufficiently large systems. Approaching
+the dimerized phase from finite temperature, the lattice dynamics mirrors the
+behavior of a three dimensional system. For the efficient measurement of Greens
+functions, we introduce a mapping from the stochastic series expansion to
+continuous imaginary time.
+",[],False,,
+0704.3852,2007-04-29T19:14:28,"  Molecular dynamics simulations are used to study fluidization of a vertically
+vibrated, three-dimensional shallow granular layer. As the container
+acceleration is increased above g, the granular temperature and root mean
+square particle displacement increase, gradually fluidizing the layer. For
+nearly elastic particles, or low shaking frequencies, or small layer depths,
+the end of the fluidization process is marked by an abrupt increase in the
+granular temperature and rms particle displacement. The layer is then fully
+fluidized since macroscopic, fluid-like phenomena such as convection rolls and
+surface waves are observed. Increasing the total dissipation (by either
+decreasing the restitution coefficient or increasing the total number of
+particles) decreases the increase in granular temperature and rms particle
+displacement at fluidization, and shifts the increase to higher accelerations.
+Increasing the frequency also decreases the magnitude of the jump, and shifts
+the change to lower accelerations.
+",[],False,,
+0705.0153,2007-05-01T18:33:22,"  We propose a generic test for models in which gravity is modified to do away
+with dark matter. These models tend to have gravitons couple to a different
+metric than ordinary matter. A strong test of such models comes from comparing
+the arrival time of the gravitational wave pulse from a cosmological event such
+as a supernova with the arrival times of the associated pulses of neutrinos and
+photons. For SN 1987a we show that the gravity wave would have arrived 5.3 days
+after the neutrino pulse.
+",[],False,,
+0704.0470,2007-04-03T22:12:02,"  We probe turbulence structure from centimetric to metric scales by
+simultaneous imagery at mid-infrared and visible wavelengths at the VLT
+telescope and show that it departs significantly from the commonly used
+Kolmogorov model. The data can be fitted by the von Karman model with an outer
+scale of the order of 30 m and we see clear signs of the phase structure
+function saturation across the 8-m VLT aperture. The image quality improves in
+the infrared faster than the standard lambda^{-1/5} scaling and may be
+diffraction-limited at 30-m apertures even without adaptive optics at
+wavelengths longer than 8 micron.
+",[],False,,
+0704.0159,2007-04-02T11:39:47,"  We present a new high-resolution angle-resolved photoemission study of
+1\textit{T}-TiSe$_{2}$ in both, its room-temperature, normal phase and its
+low-temperature, charge-density wave phase. At low temperature the
+photoemission spectra are strongly modified, with large band renormalisations
+at high-symmetry points of the Brillouin zone and a very large transfer of
+spectral weight to backfolded bands. A theoretical calculation of the spectral
+function for an excitonic insulator phase reproduces the experimental features
+with very good agreement. This gives strong evidence in favour of the excitonic
+insulator scenario as a driving force for the charge-density wave transition in
+1\textit{T}-TiSe$_{2}$.
+",[],False,,
+0704.1298,2007-04-10T20:00:16,"  Over the last few years, optical, mid-infrared and X-ray surveys have brought
+to light a significant number of candidate obscured AGN and, among them, many
+Type 2 quasars, the long-sought after ""big cousins'' of local Seyfert 2
+galaxies. However, despite the large amount of multi-wavelength data currently
+available, a proper census and a panchromatic view of the obscured AGN/quasar
+population are still missing, mainly due to observational limitations. Here we
+provide a review of recent results on the identification of obscured AGN,
+focusing primarily on the population of Type 2 quasars selected in the optical
+band from the Sloan Digital Sky Survey.
+",[],False,,
+0704.0499,2007-04-04T07:22:56,"  We investigate cooperative wireless relay networks in which the nodes can
+help each other in data transmission. We study different coding strategies in
+the single-source single-destination network with many relay nodes. Given the
+myriad of ways in which nodes can cooperate, there is a natural routing
+problem, i.e., determining an ordered set of nodes to relay the data from the
+source to the destination. We find that for a given route, the
+decode-and-forward strategy, which is an information theoretic cooperative
+coding strategy, achieves rates significantly higher than that achievable by
+the usual multi-hop coding strategy, which is a point-to-point non-cooperative
+coding strategy. We construct an algorithm to find an optimal route (in terms
+of rate maximizing) for the decode-and-forward strategy. Since the algorithm
+runs in factorial time in the worst case, we propose a heuristic algorithm that
+runs in polynomial time. The heuristic algorithm outputs an optimal route when
+the nodes transmit independent codewords. We implement these coding strategies
+using practical low density parity check codes to compare the performance of
+the strategies on different routes.
+",[],False,,
+0705.0742,2007-05-05T12:04:52,"  We propose a soft-output detection scheme for Multiple-Input-Multiple-Output
+(MIMO) systems. The detector employs Markov Chain Monte Carlo method to compute
+bit reliabilities from the signals received and is thus suited for coded MIMO
+systems. It offers a good trade-off between achievable performance and
+algorithmic complexity.
+",[],False,,
+0704.2943,2007-04-23T08:36:53,"  The magneto-rotational instability is presently the most promising source of
+turbulent transport in accretion disks. However, some important issues still
+need to be addressed to quantify the role of MRI in disks; in particular no
+systematic investigation of the role of the physical dimensionless parameters
+of the problem on the dimensionless transport has been undertaken yet. First,
+we complete existing investigations on the field strength dependence by showing
+that the transport in high magnetic pressure disks close to marginal stability
+is highly time-dependent and surprisingly efficient. Second, we bring to light
+a significant dependence of the global transport on the magnetic Prandtl
+number, with $\alpha\propto Pm^\delta$ for the explored range: $0.12<Pm<8$ and
+$200<Re<6400$ ($\delta$ being in the range 0.25 to 0.5). We show that the
+dimensionless transport is not correlated to the dimensionless linear growth
+rate, contrarily to a largely held expectation. More generally, these results
+stress the need to control dissipation processes in astrophysical simulations.
+","['important', 'promising']",True,,
+0704.3459,2007-04-25T23:07:33,"  When CP asymmetries in $B^0(t)\to \pi^+ \pi^-$ are combined using broken
+flavor SU(3) with decay rates for $B^+\to K^0\pi^+$ and/or $B^0\to K^+\pi^-$,
+one can obtain stringent limits on the weak phase $\gamma$ which are consistent
+with those obtained from other CKM constraints. Experimental data in the past
+few years have improved to the extent that systematic errors associated with
+uncertainty in SU(3) symmetry breaking dominate the determination of $\gamma$.
+We obtain a value $\gamma =(73 \pm 4^{+10}_{-8})^\circ$, where the first error
+is statistical while the second one is systematic.
+",[],False,,
+0704.0375,2007-04-03T12:20:31,"  The structure of three laminar premixed rich flames has been investigated: a
+pure methane flame and two methane flames doped by allene and propyne,
+respectively. The gases of the three flames contain 20.9% (molar) of methane
+and 33.4% of oxygen, corresponding to an equivalence ratio of 1.25 for the pure
+methane flame. In both doped flames, 2.49% of C3H4 was added, corresponding to
+a ratio C3H4/CH4 of 12% and an equivalence ratio of 1.55. The three flames have
+been stabilized on a burner at a pressure of 6.7 kPa using argon as dilutant,
+with a gas velocity at the burner of 36 cm/s at 333 K. The concentration
+profiles of stable species were measured by gas chromatography after sampling
+with a quartz microprobe. Quantified species included carbon monoxide and
+dioxide, methane, oxygen, hydrogen, ethane, ethylene, acetylene, propyne,
+allene, propene, propane, 1,2-butadiene, 1,3-butadiene, 1-butene, isobutene,
+1-butyne, vinylacetylene, and benzene. The temperature was measured using a
+PtRh (6%)-PtRh (30%) thermocouple settled inside the enclosure and ranged from
+700 K close to the burner up to 1850 K. In order to model these new results,
+some improvements have been made to a mechanism previously developed in our
+laboratory for the reactions of C3-C4 unsaturated hydrocarbons. The main
+reaction pathways of consumption of allene and propyne and of formation of C6
+aromatic species have been derived from flow rate analyses.
+",[],False,,
+0704.0080,2007-04-01T10:20:37,"  We show that the globular cluster mass function (GCMF) in the Milky Way
+depends on cluster half-mass density (rho_h) in the sense that the turnover
+mass M_TO increases with rho_h while the width of the GCMF decreases. We argue
+that this is the expected signature of the slow erosion of a mass function that
+initially rose towards low masses, predominantly through cluster evaporation
+driven by internal two-body relaxation. We find excellent agreement between the
+observed GCMF -- including its dependence on internal density rho_h, central
+concentration c, and Galactocentric distance r_gc -- and a simple model in
+which the relaxation-driven mass-loss rates of clusters are approximated by
+-dM/dt = mu_ev ~ rho_h^{1/2}. In particular, we recover the well-known
+insensitivity of M_TO to r_gc. This feature does not derive from a literal
+``universality'' of the GCMF turnover mass, but rather from a significant
+variation of M_TO with rho_h -- the expected outcome of relaxation-driven
+cluster disruption -- plus significant scatter in rho_h as a function of r_gc.
+Our conclusions are the same if the evaporation rates are assumed to depend
+instead on the mean volume or surface densities of clusters inside their tidal
+radii, as mu_ev ~ rho_t^{1/2} or mu_ev ~ Sigma_t^{3/4} -- alternative
+prescriptions that are physically motivated but involve cluster properties
+(rho_t and Sigma_t) that are not as well defined or as readily observable as
+rho_h. In all cases, the normalization of mu_ev required to fit the GCMF
+implies cluster lifetimes that are within the range of standard values
+(although falling towards the low end of this range). Our analysis does not
+depend on any assumptions or information about velocity anisotropy in the
+globular cluster system.
+",[],False,,

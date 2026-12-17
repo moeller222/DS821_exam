@@ -1,0 +1,1542 @@
+id,date,text,matched_terms,dictionary_match,manual_label,manual_notes
+2211.02441,2022-11-04T13:29:33,"  Existence theory in economics is usually in real domains such as the findings
+of chaotic trajectories in models of economic growth, tatonnement, or
+overlapping generations models. Computational examples, however, sometimes
+converge rapidly to cyclic orbits when in theory they should be nonperiodic
+almost surely. We explain this anomaly as the result of digital approximation
+and conclude that both theoretical and numerical behavior can still illuminate
+essential features of the real data.
+",,False,0,"The abstract presents theoretical and computational findings in economics in a neutral, descriptive manner. No clear promotional language is identified."
+1907.00262,2019-06-29T19:27:57,"  Pruning is a standard technique for removing unnecessary structure from a
+neural network to reduce its storage footprint, computational demands, or
+energy consumption. Pruning can reduce the parameter-counts of many
+state-of-the-art neural networks by an order of magnitude without compromising
+accuracy, meaning these networks contain a vast amount of unnecessary
+structure. In this paper, we study the relationship between pruning and
+interpretability. Namely, we consider the effect of removing unnecessary
+structure on the number of hidden units that learn disentangled representations
+of human-recognizable concepts as identified by network dissection. We aim to
+evaluate how the interpretability of pruned neural networks changes as they are
+compressed. We find that pruning has no detrimental effect on this measure of
+interpretability until so few parameters remain that accuracy beings to drop.
+Resnet-50 models trained on ImageNet maintain the same number of interpretable
+concepts and units until more than 90% of parameters have been pruned.
+",state-of-the-art,True,0,“State-of-the-art” describes existing neural networks rather than explicitly promoting the contribution of the paper.
+2112.11210,2021-12-21T13:44:48,"  We present the principled design of a control pipeline for the synthesis of
+policies from examples data. The pipeline, based on a discretized design which
+we term as discrete fully probabilistic design, expounds an algorithm recently
+introduced in Gagliardi and Russo (2021) to synthesize policies from examples
+for constrained, stochastic and nonlinear systems. Contrary to other
+approaches, the pipeline we present: (i) does not need the constraints to be
+fulfilled in the possibly noisy example data; (ii) enables control synthesis
+even when the data are collected from an example system that is different from
+the one under control. The design is benchmarked numerically on an example that
+involves controlling an inverted pendulum with actuation constraints starting
+from data collected from a physically different pendulum that does not satisfy
+the system-specific actuation constraints. We also make our fully documented
+code openly available.
+",,False,0,The abstract describes the design and evaluation of a control pipeline. The claims are presented in a technical and descriptive manner.
+1806.09849,2018-06-26T08:53:44,"  While many studies and tools target the basic stabilizability problem of
+networked control systems (NCS), nowadays modern systems require more
+sophisticated objectives such as those expressed as formulae in linear temporal
+logic or as automata on infinite strings. One general technique to achieve this
+is based on so-called symbolic models, where complex systems are approximated
+by finite abstractions, and then, correct-by-construction controllers are
+automatically synthesized for them. We present tool SENSE for the construction
+of finite abstractions for NCS and the automated synthesis of controllers.
+Constructed controllers enforce complex specifications over plants in NCS by
+taking into account several non-idealities of the communication channels.
+  Given a symbolic model of the plant and network parameters, SENSE can
+efficiently construct a symbolic model of the NCS, by employing operations on
+binary decision diagrams (BDDs). Then, it synthesizes symbolic controllers
+satisfying a class of specifications. It has interfaces for the simulation and
+the visualization of the resulting closed-loop systems using OMNETPP and
+MATLAB. Additionally, SENSE can generate ready-to-implement VHDL/Verilog or
+C/C++ codes from the synthesized controllers.
+",sophisticated,True,0,“Sophisticated” describes the complexity of existing objectives. The term is used in a technical context rather than to promote the presented tool.
+1701.08849,2017-01-30T22:09:23,"  In the context of embedded systems design, two important challenges are still
+under investigation. First, improve real-time data processing,
+reconfigurability, scalability, and self-adjusting capabilities of hardware
+components. Second, reduce power consumption through low-power design
+techniques as clock gating, logic gating, and dynamic partial reconfiguration
+(DPR) capabilities. Today, several application, e.g., cryptography,
+Software-defined radio or aerospace missions exploit the benefits of DPR of
+programmable logic devices. The DPR allows well defined reconfigurable FPGA
+region to be modified during runtime. However, it introduces an overhead in
+term of power consumption and time during the reconfiguration phase. In this
+paper, we present an investigation of power consumption overhead of the DPR
+process using a high-speed digital oscilloscope and the shunt resistor method.
+Results in terms of reconfiguration time and power consumption overhead for
+Virtex 5 FPGAs are shown.
+",important,True,0,“Important challenges” refers to research problems in the field. The abstract mainly describes the research objectives and technical investigation without clear promotional language.
+1707.07379,2017-07-24T02:18:13,"  Current travel demand models are unable to predict long-range trends in
+travel behavior as they do not entail a mechanism that projects membership and
+market share of new modes of transport (Uber, Lyft, etc). We propose
+integrating discrete choice and technology adoption models to address the
+aforementioned issue. In order to do so, we build on the formulation of
+discrete mixture models and specifically Latent Class Choice Models (LCCMs),
+which were integrated with a network effect model. The network effect model
+quantifies the impact of the spatial/network effect of the new technology on
+the utility of adoption. We adopted a confirmatory approach to estimating our
+dynamic LCCM based on findings from the technology diffusion literature that
+focus on defining two distinct types of adopters: innovator/early adopters and
+imitators. LCCMs allow for heterogeneity in the utility of adoption for the
+various market segments i.e. innovators/early adopters, imitators and
+non-adopters. We make use of revealed preference (RP) time series data from a
+one-way carsharing system in a major city in the United States to estimate
+model parameters. The data entails a complete set of member enrollment for the
+carsharing service for a time period of 2.5 years after being launched.
+Consistent with the technology diffusion literature, our model identifies three
+latent classes whose utility of adoption have a well-defined set of preferences
+that are significant and behaviorally consistent. The technology adoption model
+predicts the probability that a certain individual will adopt the service at a
+certain time period, and is explained by social influences, network effect,
+socio-demographics and level-of-service attributes. Finally, the model was
+calibrated and then used to forecast adoption of the carsharing system for
+potential investment strategy scenarios.
+",,False,0,The abstract describes a proposed model and its application in a technical manner. No clear promotional language is identified.
+1303.2221,2013-03-09T15:31:48,"  Relationships between entities in datasets are often of multiple nature, like
+geographical distance, social relationships, or common interests among people
+in a social network, for example. This information can naturally be modeled by
+a set of weighted and undirected graphs that form a global multilayer graph,
+where the common vertex set represents the entities and the edges on different
+layers capture the similarities of the entities in term of the different
+modalities. In this paper, we address the problem of analyzing multi-layer
+graphs and propose methods for clustering the vertices by efficiently merging
+the information provided by the multiple modalities. To this end, we propose to
+combine the characteristics of individual graph layers using tools from
+subspace analysis on a Grassmann manifold. The resulting combination can then
+be viewed as a low dimensional representation of the original data which
+preserves the most important information from diverse relationships between
+entities. We use this information in new clustering methods and test our
+algorithm on several synthetic and real world datasets where we demonstrate
+superior or competitive performances compared to baseline and state-of-the-art
+techniques. Our generic framework further extends to numerous analysis and
+learning problems that involve different types of information on graphs.
+","state-of-the-art, important",True,1,The abstract uses evaluative expressions such as “most important information” and “superior or competitive performances” to emphasize the method's performance and applicability.
+2209.12973,2022-09-26T19:14:56,"  Pandemics, in addition to affecting the health of populations, can have huge
+impacts on their social and economic behavior. These factors, on the other
+hand, have the potential to feed back to and influence the disease spreading.
+It is important to systematically study these interrelations, to determine
+which ones have significant effects, and whether the effects are adverse or
+beneficial. Our recently developed epidemic model with agent-based and
+geographical elements is used in this study for such a purpose. We perform an
+extensive parameter space exploration of the socio-economic part of the model,
+including factors like the attitudes (called values) of the agents towards the
+disease spreading, health, economic situation, and regulations by government
+agents. We search for prominent patterns from the resulting simulated data
+using basic classification tools, namely self-organizing maps and principal
+component analysis. We seek to isolate the most important value parameters of
+the population and government agents influencing the disease spreading speed
+and patterns, and monitor different quantities of the model output, such as
+infection rates, the propagation speed of the epidemic, economic activity,
+government regulations, and the compliance of population. Out of these, the
+ones describing the epidemic spreading were resulting in the most distinctive
+clustering of the data, and they were selected as the basis of the remaining
+analysis. We relate the found clusters to three distinct types of disease
+spreading: wave-like, chaotic, and transitional spreading patterns. The most
+important value parameter contributing to phase changes between these phases
+was found to be the compliance of the population agents towards the government
+regulations.
+",important,True,0,“Important” is used to describe the relevance of research questions and model parameters. It does not clearly function as promotional language.
+1012.5357,2010-12-24T07:54:02,"  We empirically analyze two versions of the well-known ""randomized rumor
+spreading"" protocol to disseminate a piece of information in networks. In the
+classical model, in each round each informed node informs a random neighbor. In
+the recently proposed quasirandom variant, each node has a (cyclic) list of its
+neighbors. Once informed, it starts at a random position of the list, but from
+then on informs its neighbors in the order of the list. While for sparse random
+graphs a better performance of the quasirandom model could be proven, all other
+results show that, independent of the structure of the lists, the same
+asymptotic performance guarantees hold as for the classical model. In this
+work, we compare the two models experimentally. This not only shows that the
+quasirandom model generally is faster, but also that the runtime is more
+concentrated around the mean. This is surprising given that much fewer random
+bits are used in the quasirandom process. These advantages are also observed in
+a lossy communication model, where each transmission does not reach its target
+with a certain probability, and in an asynchronous model, where nodes send at
+random times drawn from an exponential distribution. We also show that
+typically the particular structure of the lists has little influence on the
+efficiency.
+",,False,1,"Although no dictionary terms are matched, the abstract uses positive evaluative expressions such as “faster”, “surprising” and “advantages” to emphasize the benefits of the proposed approach."
+0708.0315,2007-08-02T10:48:48,"  In this note we present concrete applications of the general treatment of
+anisotropic thermo-elasticity developed in Part I.
+",,False,0,The abstract provides a neutral description of applications of a previously developed theoretical framework. No clear promotional language is identified.
+1201.6090,2012-01-29T23:00:30,"  We present a parallel approximation algorithm for a class of mixed packing
+and covering semidefinite programs which generalize on the class of positive
+semidefinite programs as considered by Jain and Yao [2011]. As a corollary we
+get a faster approximation algorithm for positive semidefinite programs with
+better dependence of the parallel running time on the approximation factor, as
+compared to that of Jain and Yao [2011]. Our algorithm and analysis is on
+similar lines as that of Young [2001] who considered analogous linear programs.
+",,False,1,The abstract emphasizes the proposed algorithm's performance by describing it as faster and highlighting its better dependence on the approximation factor compared with prior work.
+1509.06198,2015-09-21T11:59:51,"  The weak-scale U(1) Abelian Higgs Model (AHM) is the simplest spontaneous
+symmetry breaking (SSB) gauge theory. The extended AHM (E-AHM) adds certain
+heavy scalars $\Phi$ and fermions $\psi$. In Lorenz gauge, these theories have
+a global U(1) conserved physical current, but no conserved charge. As shown by
+Kibble, the Goldstone theorem applies, there is a massless derivatively coupled
+Nambu-Goldstone boson (NGB). Proof of all-loop-orders renormalizability and
+unitarity is tricky because the BRST-invariant Lagrangian is not U(1)
+symmetric. Nevertheless, Slavnov-Taylor identities guarantee that on-shell
+T-matrix elements of physical states are independent of anomaly-free gauge
+transformations. We observe that they are therefore also independent of the
+usual anomaly-free U(1) global transformations. It follows that the associated
+global current, is exactly conserved for amplitudes of physical states. We
+identify corresponding Ward-Takahashi identities (WTI). In Lorenz gauge, two
+towers of ""1-soft-pion"" global WTI govern the scalar-sector, and represent a
+new global U(1)xBRST symmetry not of the Lagrangian but of the physics. The
+first gives relations among off-shell Green's functions, the second governs
+on-shell T-matrix elements, replacing the Adler self-consistency conditions.
+These WTI constrain the all-loop-orders scalar-sector low-energy effective
+Lagrangian. Consequently, certain heavy CP-conserving heavy matter
+representations decouple completely in the $M_{Heavy}^2/m_{Weak}^2 \to \infty$
+limit. SSB (E-)AHM physics therefore has more symmetry than does its
+BRST-invariant Lagrantian. The NGB decouples from the observable particle
+spectrum in the usual way, when the observable vector absorbs it, as if it were
+a gauge transformation, hiding both towers of WTI from observable particle
+physics.
+",effective,True,0,"The abstract describes theoretical consequences and symmetry relations. The term “new” refers to the claimed physical symmetry, but the overall presentation is primarily technical and descriptive."
+2105.13011,2021-05-27T08:56:17,"  With the capability of accurately representing a functional relationship
+between the inputs of a physical system's model and output quantities of
+interest, neural networks have become popular for surrogate modeling in
+scientific applications. However, as these networks are over-parameterized,
+their training often requires a large amount of data. To prevent overfitting
+and improve generalization error, regularization based on, e.g., $\ell_1$- and
+$\ell_2$-norms of the parameters is applied. Similarly, multiple connections of
+the network may be pruned to increase sparsity in the network parameters. In
+this paper, we explore the effects of sparsity promoting
+$\ell_1$-regularization on training neural networks when only a small training
+dataset from a high-fidelity model is available. As opposed to standard
+$\ell_1$-regularization that is known to be inadequate, we consider two
+variants of $\ell_1$-regularization informed by the parameters of an identical
+network trained using data from lower-fidelity models of the problem at hand.
+These bi-fidelity strategies are generalizations of transfer learning of neural
+networks that uses the parameters learned from a large low-fidelity dataset to
+efficiently train networks for a small high-fidelity dataset. We also compare
+the bi-fidelity strategies with two $\ell_1$-regularization methods that only
+use the high-fidelity dataset. Three numerical examples for propagating
+uncertainty through physical systems are used to show that the proposed
+bi-fidelity $\ell_1$-regularization strategies produce errors that are one
+order of magnitude smaller than those of networks trained only using datasets
+from the high-fidelity models.
+",,False,1,The abstract emphasizes the performance of the proposed strategies by reporting errors one order of magnitude smaller than those of the comparison methods.
+1505.05654,2015-05-21T09:29:53,"  We investigate the optimality for model selection of the so-called slope
+heuristics, $V$-fold cross-validation and $V$-fold penalization in a
+heteroscedastic with random design regression context. We consider a new class
+of linear models that we call strongly localized bases and that generalize
+histograms, piecewise polynomials and compactly supported wavelets. We derive
+sharp oracle inequalities that prove the asymptotic optimality of the slope
+heuristics---when the optimal penalty shape is known---and $V$ -fold
+penalization. Furthermore, $V$-fold cross-validation seems to be suboptimal for
+a fixed value of $V$ since it recovers asymptotically the oracle learned from a
+sample size equal to $1-V^{-1}$ of the original amount of data. Our results are
+based on genuine concentration inequalities for the true and empirical excess
+risks that are of independent interest. We show in our experiments the good
+behavior of the slope heuristics for the selection of linear wavelet models.
+Furthermore, $V$-fold cross-validation and $V$-fold penalization have
+comparable efficiency.
+",,False,1,The abstract uses evaluative language such as “sharp oracle inequalities” and “good behavior” to highlight the theoretical and experimental properties of the proposed methods.
+2307.12699,2023-07-24T11:31:56,"  We study the statistics of random functionals
+$\mathcal{Z}=\int_{0}^{\mathcal{T}}[x(t)]^{\gamma-2}dt$, where $x(t)$ is the
+trajectory of a one-dimensional Brownian motion with diffusion constant $D$
+under the effect of a logarithmic potential $V(x)=V_0\ln(x)$. The trajectory
+starts from a point $x_0$ inside an interval entirely contained in the positive
+real axis, and the motion is evolved up to the first-exit time $\mathcal{T}$
+from the interval. We compute explicitly the PDF of $\mathcal{Z}$ for
+$\gamma=0$, and its Laplace transform for $\gamma\neq0$, which can be inverted
+for particular combinations of $\gamma$ and $V_0$. Then we consider the
+dynamics in $(0,\infty)$ up to the first-passage time to the origin, and obtain
+the exact distribution for $\gamma>0$ and $V_0>-D$. By using a mapping between
+Brownian motion in logarithmic potentials and heterogeneous diffusion, we
+extend this result to functionals measured over trajectories generated by
+$\dot{x}(t)=\sqrt{2D}[x(t)]^{\theta}\eta(t)$, where $\theta<1$ and $\eta(t)$ is
+a Gaussian white noise. We also emphasize how the different interpretations
+that can be given to the Langevin equation affect the results. Our findings are
+illustrated by numerical simulations, with good agreement between data and
+theory.
+",,False,0,The abstract reports mathematical results and notes agreement between simulations and theory. The wording is primarily descriptive rather than promotional.
+0805.1544,2008-05-11T16:01:13,"  We study the asymptotic behavior of large data solutions in the energy space
+$H := H^1(\R^d)$ in very high dimension $d \geq 11$ to defocusing Schr\""odinger
+equations $i u_t + \Delta u = |u|^{p-1} u + Vu$ in $\R^d$, where $V \in
+C^\infty_0(\R^d)$ is a real potential (which could contain bound states), and
+$1+\frac{4}{d} < p < 1+\frac{4}{d-2}$ is an exponent which is
+energy-subcritical and mass-supercritical. In the spherically symmetric case,
+we show that as $t \to +\infty$, these solutions split into a radiation term
+that evolves according to the linear Schr\""odinger equation, and a remainder
+which converges in $H$ to a compact attractor $K$, which consists of the union
+of spherically symmetric almost periodic orbits of the NLS flow in $H$. The
+main novelty of this result is that $K$ is a \emph{global} attractor, being
+independent of the initial energy of the initial data; in particular, no matter
+how large the initial data is, all but a bounded amount of energy is radiated
+away in the limit.
+",,False,1,The phrase “the main novelty of this result” explicitly highlights the novelty and significance of the contribution.
+2202.09103,2022-02-18T10:09:02,"  The Two-Higgs Doublet Model (2HDM) is one of the most popular and natural
+extensions of the Higgs sector; but it has two potential fine-tuning problems,
+related to the electroweak (EW) breaking and the requirement of alignment with
+the SM Higgs boson. We have quantified the fine-tunings obtaining analytical
+expressions, both in terms of the initial 2HDM parameters and the physical ones
+(masses, mixing angles, etc.). We also provide simple approximate expressions.
+We have taken into account that the fine-tunings are not independent and
+removed the ""double counting"" by projecting the variations of the alignment
+onto the constant-${\rm v}^2$ hypersurface. The EW and the alignment
+fine-tunings become severe in different, even opposite, regions of the
+parameter space, namely in the regimes of large and small extra-Higgs masses,
+respectively; emerging an intermediate region, $500\ {\rm GeV} \leq \{m_H, m_A,
+m_{H^\pm}\} \leq 700\ {\rm GeV}$, where both are acceptably small. We also
+discuss a remarkable trend that is not obvious at first glance. Namely, for
+large $\tan\beta$ both the EW and the alignment fine-tunings become mitigated.
+In consequence, the 2HDM becomes quite natural for $\tan\beta\geq {\cal O}
+(10)$, even if $m_H, m_A, m_{H^\pm}$ are as large as 1500 GeV. We explain why
+this is not the case for the 2HDM stemming from supersymmetry. We have
+illustrated all these trends by numerically analyzing several representative
+scenarios.
+",,False,1,The abstract uses evaluative expressions such as “remarkable trend” and “quite natural” to emphasize the implications of the findings.
+2201.08672,2022-01-21T12:37:27,"  Noise affects the coherence of qubits and thereby places a bound on the
+performance of quantum computers. We theoretically study a generic two-level
+system with fluctuating control parameters in a photonic cavity and find that
+basic features of the noise spectral density are imprinted in the transient
+transmission through the cavity. We obtain analytical expressions for generic
+noise and proceed to study the cases of quasistatic, white and $1/f^{\alpha}$
+noise in more detail. Additionally, we propose a way of extracting the spectral
+density for arbitrary noise in a frequency band only bounded by the range of
+the qubit-cavity detuning and with an exponentially decaying error due to
+finite measurement times. Our results suggest that measurements of the
+time-dependent transmission probability represent a novel way of extracting
+noise characteristics.
+",novel,True,1,"The abstract describes the proposed extraction procedure as a “novel way” of obtaining noise characteristics, explicitly emphasizing its novelty."
+1105.4018,2011-05-20T06:36:29,"  Let h be a p-isogeny of elliptic curves. We describe how to perform
+h-descents on the nontrivial elements in the Shafarevich-Tate group which are
+killed by the dual isogeny h'. This makes computation of p-Selmer groups of
+elliptic curves admitting a p-isogeny over Q feasible for p = 5,7 in cases
+where an isogeny descent is insufficient and a full p-descent would be
+infeasible. As an application we complete the verification of the full Birch
+and Swinnerton-Dyer conjectural formula for all elliptic curves over Q of rank
+zero or one and conductor less than 5000.
+",,False,0,"The abstract reports a computational application and verification of a conjectural formula in a factual, technical manner."
+1512.04101,2015-12-13T18:59:58,"  We characterize the phase space for the infinite volume limit of a
+ferromagnetic mean-field XY model in a random field pointing in one direction
+with two symmetric values. We determine the stationary solutions and detect
+possible phase transitions in the interaction strength for fixed random field
+intensity. We show that at low temperature magnetic ordering appears
+perpendicularly to the field. The latter situation corresponds to a spin-flop
+transition.
+",,False,0,"The abstract presents the characterization of a mathematical model and its phase transitions in a neutral, technical manner."
+1911.04744,2019-11-12T09:08:26,"  We consider the problem of estimating the spatial separation between two
+mutually incoherent point light sources using the super-resolution imaging
+technique based on spatial mode demultiplexing with noisy detectors. We show
+that in the presence of noise the resolution of the measurement is limited by
+the signal-to-noise ratio (SNR) and the minimum resolvable spatial separation
+has a characteristic dependence of $\sim$SNR$^{-1/2}$. Several detection
+techniques, including direct photon counting, as well as homodyne and
+heterodyne detection are considered.
+",,False,0,The abstract describes measurement limits and compares detection techniques without clearly promotional or self-evaluative language.
+2303.02969,2023-03-06T08:53:27,"  This study describes the development of a novel numerical optimization
+framework to maximize the endurance of unmanned aerial vehicles (UAVs). We
+address the problem of numerically determining the optimal thrust and cruise
+angle of attack in a two-dimensional space for a UAV under certain initial,
+periodic, and bound constraints. The time horizon of the free final time
+optimal control problem (OCP) is first normalized, and the normalized OCP in
+integral form is discretized in physical space into a nonlinear programming
+problem (NLP) using Fourier collocation and quadrature based on equispaced
+points. Great attention in this work is placed on the accurate detection of
+jump discontinuities and resolving the thrust history effectively directly from
+the Fourier pseudospectral (FPS) data through a novel edge-detection method
+without any smoothing techniques. The numerical results demonstrate that the
+proposed method is simple, stable, and easy to implement.
+",novel,True,1,"The abstract emphasizes novelty through “novel numerical optimization framework” and “novel edge-detection method,” and also describes the method positively as simple, stable, and easy to implement."
+1408.3386,2014-08-14T19:00:11,"  In the present paper we consider application of overcomplete dictionaries to
+solution of general ill-posed linear inverse problems. Construction of an
+adaptive optimal solution for such problems usually relies either on a singular
+value decomposition or representation of the solution via an orthonormal basis.
+The shortcoming of both approaches lies in the fact that, in many situations,
+neither the eigenbasis of the linear operator nor a standard orthonormal basis
+constitutes an appropriate collection of functions for sparse representation of
+the unknown function. In the context of regression problems, there have been an
+enormous amount of effort to recover an unknown function using an overcomplete
+dictionary. One of the most popular methods, Lasso, is based on minimizing the
+empirical likelihood and requires stringent assumptions on the dictionary, the,
+so called, compatibility conditions. While these conditions may be satisfied
+for the original dictionary functions, they usually do not hold for their
+images due to contraction imposed by the linear operator. In what follows, we
+bypass this difficulty by a novel approach which is based on inverting each of
+the dictionary functions and matching the resulting expansion to the true
+function, thus, avoiding unrealistic assumptions on the dictionary and using
+Lasso in a predictive setting. We examine both the white noise and the
+observational model formulations and also discuss how exact inverse images of
+the dictionary functions can be replaced by their approximate counterparts.
+Furthermore, we show how the suggested methodology can be extended to the
+problem of estimation of a mixing density in a continuous mixture. For all the
+situations listed above, we provide the oracle inequalities for the risk in a
+finite sample setting. Simulation studies confirm good computational properties
+of the Lasso-based technique.
+",novel,True,1,"The abstract explicitly presents a “novel approach” and highlights its advantages, including avoiding unrealistic assumptions and demonstrating good computational properties."
+1712.04894,2017-12-13T18:01:56,"  A multiplicative Hankel operator is an operator with matrix representation
+$M(\alpha) = \{\alpha(nm)\}_{n,m=1}^\infty$, where $\alpha$ is the generating
+sequence of $M(\alpha)$. Let $\mathcal{M}$ and $\mathcal{M}_0$ denote the
+spaces of bounded and compact multiplicative Hankel operators, respectively. In
+this note it is shown that the distance from an operator $M(\alpha) \in
+\mathcal{M}$ to the compact operators is minimized by a nonunique compact
+multiplicative Hankel operator $N(\beta) \in \mathcal{M}_0$, $$\|M(\alpha) -
+N(\beta)\|_{\mathcal{B}(\ell^2(\mathbb{N}))} = \inf \left \{\|M(\alpha) - K
+\|_{\mathcal{B}(\ell^2(\mathbb{N}))} \, : \, K \colon \ell^2(\mathbb{N}) \to
+\ell^2(\mathbb{N}) \textrm{ compact} \right\}.$$ Intimately connected with this
+result, it is then proven that the bidual of $\mathcal{M}_0$ is isometrically
+isomorphic to $\mathcal{M}$, $\mathcal{M}_0^{\ast \ast} \simeq \mathcal{M}$. It
+follows that $\mathcal{M}_0$ is an M-ideal in $\mathcal{M}$. The dual space
+$\mathcal{M}_0^\ast$ is isometrically isomorphic to a projective tensor product
+with respect to Dirichlet convolution. The stated results are also valid for
+small Hankel operators on the Hardy space $H^2(\mathbb{D}^d)$ of a finite
+polydisk.
+",,False,0,"The term “nonunique” is part of a mathematical description. The abstract otherwise presents operator-theoretic results in a neutral, technical manner."
+2112.02726,2021-12-06T00:55:55,"  Recent studies have revealed that the interlayer interaction in
+two-dimensional (2D) layered materials is not simply of van der Waals character
+but could coexist with quasi-bonding character. Here we classify the interlayer
+quasi-bonding interactions into two main categories (I: homo-occupancy
+interaction, II: hetero-occupancy interaction) according to the occupancy of
+the involved energy bands near the Fermi level. Then we investigate the
+quasi-bonding-interaction-induced band structure evolution of several
+representative 2D materials based on density functional theory calculations.
+Further calculations confirm that this classification is applicable to generic
+2D layered materials and provides a unified understanding of the total strength
+of interlayer interaction, which is a synergetic effect of the van der Waals
+attraction and the quasi-bonding interaction. The latter is stabilizing in main
+category II and destabilizing in main category I. Thus, the total interlayer
+interaction strength is relatively stronger in category II and weaker in
+category I.
+",,False,0,The abstract classifies physical interactions and describes their effects on material properties. The claims are presented descriptively without clear promotional language.
+1111.0404,2011-11-02T06:51:32,"  The origin of land plants was one of the most important events in
+evolutionary history of earth in terms of its broad impact on metazoan life and
+the biotic environment. Because vascular tissues enabled land plants to meet
+the challenges of terrestrial life, it is important to understand the
+mechanistic basis of water transport through these tissues from soil to the
+canopy of trees, in some cases almost 100 meters high. The answers to these
+questions involve not only the biology of plant vasculature, but also the
+physical properties of water that enable such transport. Although early
+researchers proposed the hypothesis of cohesion-tension of water as the likely
+mechanism for sap ascent, the exact mechanism of transport continues to be a
+hotly debated topic in the field of plant physiology. This debate continues to
+be enriched with several sophisticated studies on plants of various
+morphologies growing in diverse habitats. Although a wealth of evidence has
+upheld the cohesion-tension theory as being fundamentally correct, several
+important details about how plants deal with vascular stress remain unknown.
+Here, we review the recent literature on this topic with the aim of
+highlighting how a multi-disciplinary perspective has contributed to our
+understanding of the cohesion-tension theory of sap ascent in plants.
+","important, sophisticated",True,1,The review uses evaluative expressions such as “most important events” and “sophisticated studies” to emphasize the significance and quality of the research discussed.
+1704.08823,2017-04-28T07:04:19,"  Generalized spatial modulation (GenSM) aided millimeter wave (mmWave)
+multiple-input multiple-output (MIMO) has recently received substantial
+academic attention. However, due to the insufficient exploitation of the
+transmitter's knowledge of the channel state information (CSI), the achievable
+rates of state-of-the-art GenSM-aided mmWave MIMO systems are far from being
+optimal. Against this background, a novel analog precoding scheme is proposed
+in this paper to improve the spectral efficiency (SE) of conventional
+GenSM-aided mmWave MIMOs. More specifically, we firstly manage to lower-bound
+the achievable SE of GenSM-aided mmWave MIMO with a closed-form expression.
+Secondly, by exploiting this lower bound as a cost function, a low-complexity
+iterative algorithm is proposed to design the analog precoder for SE
+maximization. Finally, numerical simulations are conducted to substantiate the
+superior performance of the proposed design with respect to state-of-the-art
+GenSM-aided mmWave MIMO schemes.
+","novel, state-of-the-art",True,1,The abstract explicitly promotes a “novel” precoding scheme and claims “superior performance” compared with state-of-the-art methods.
+2406.12065,2024-06-17T20:08:05,"  Task-based fMRI uses actions or stimuli to trigger task-specific brain
+responses and measures them using BOLD contrast. Despite the significant
+task-induced spatiotemporal brain activation fluctuations, most studies on
+task-based fMRI ignore the task context information aligned with fMRI and
+consider task-based fMRI a coherent sequence. In this paper, we show that using
+the task structures as data-driven guidance is effective for spatiotemporal
+analysis. We propose STNAGNN, a GNN-based spatiotemporal architecture, and
+validate its performance in an autism classification task. The trained model is
+also interpreted for identifying autism-related spatiotemporal brain
+biomarkers.
+",effective,True,1,The abstract describes the proposed use of task structures as “effective” for spatiotemporal analysis and presents a new architecture and its application.
+1002.2125,2010-02-10T16:33:03,"  [Abridged] We consider the dynamics of a system of hot super-Earths or
+Neptunes such as HD 40307. We show that, as tidal interaction with the central
+star leads to small eccentricities, the planets in this system could be
+undergoing resonant coupling even though the period ratios depart significantly
+from very precise commensurability. In a three planet system, this is indicated
+by the fact that resonant angles librate or are associated with long term
+changes to the orbital elements. We propose that the planets in HD 40307 were
+in a strict Laplace resonance while they migrated through the disc. After
+entering the disc inner cavity, tidal interaction would cause the period ratios
+to increase from two but with the inner pair deviating less than the outer
+pair, counter to what occurs in HD 40307. However, the relationship between
+these pairs that occurs in HD 40307 might be produced if the resonance is
+impulsively modified by an event like a close encounter shortly after the
+planetary system decouples from the disc. We find this to be in principle
+possible for a small relative perturbation on the order of a few 1.d-3 but then
+we find that evolution to the present system in a reasonable time is possible
+only if the masses are significantly larger than the minimum masses and tidal
+dissipation is very effective. On the other hand we found that a system like HD
+40307 with minimum masses and more realistic tidal dissipation could be
+produced if the eccentricity of the outermost planet was impulsively increased
+to about 0.15. The form of resonantly coupled tidal evolution we consider here
+is quite general and could be of greater significance for systems with inner
+planets on significantly shorter orbital periods characteristic of for example
+CoRoT 7 b.
+",effective,True,0,"The word “effective” describes the physical strength of tidal dissipation, not the quality or promotional value of the research."
+2109.12217,2021-09-24T22:11:18,"  Resolving a conjecture of Zhi-Wei Sun, we prove that every rational number
+can be represented as a sum of distinct unit fractions whose denominators are
+practical numbers. The same method applies to allowed denominators that are
+closed under multiplication by two and include a multiple of every positive
+integer, including the odious numbers, evil numbers, Hardy-Ramanujan numbers,
+Jordan-Polya numbers, and fibbinary numbers.
+",,False,0,"The abstract presents a proof resolving a conjecture and describes mathematical applications in a factual manner, without clear promotional language."
+1009.0224,2010-09-01T17:19:40,"  The computation of the energy spectra of Standard Model particles originated
+from the annihilation/decay of dark matter particles is of primary importance
+in indirect searches of dark matter. We compute how the inclusion of
+electroweak corrections significantly alter such spectra when the mass M of
+dark matter particles is larger than the electroweak scale: soft electroweak
+gauge bosons are copiously radiated opening new channels in the final states
+which otherwise would be forbidden if such corrections are neglected. All
+stable particles are therefore present in the final spectrum, independently of
+the primary channel of dark matter annihilation/decay. Such corrections are
+model independent.
+",,False,0,The phrase “primary importance” describes the scientific relevance of a calculation in dark-matter searches. The abstract otherwise reports technical findings without clearly promoting its own method.
+1806.03477,2018-06-09T14:06:49,"  We consider a non-relativistic two-dimensional (2D) hydrogen-like atom in a
+weak, static, uniform magnetic field perpendicular to the atomic plane. Within
+the framework of the Rayleigh-Schr\""odinger perturbation theory, using the
+Sturmian expansion of the generalized radial Coulomb Green function, we derive
+explicit analytical expressions for corrections to an arbitrary planar
+hydrogenic bound-state energy level, up to the fourth order in the strength of
+the perturbing magnetic field. In the case of the ground state, we correct an
+expression for the fourth-order correction to energy available in the
+literature.
+",,False,0,"The abstract reports analytical corrections to an existing expression in a neutral, technical manner."
+2302.13103,2023-02-25T15:43:26,"  Let $\Gamma=q_1\mathbb{Z}\oplus q_2 \mathbb{Z}\oplus\cdots\oplus
+q_d\mathbb{Z}$ with arbitrary positive integers $q_l$, $l=1,2,\cdots,d$. Let
+$\Delta_{\rm discrete}+V$ be the discrete Schr\""odinger operator on
+$\mathbb{Z}^d$, where $\Delta_{\rm discrete}$ is the discrete Laplacian on
+$\mathbb{Z}^d$ and the function $V:\mathbb{Z}^d\to \mathbb{C}$ is
+$\Gamma$-periodic. We prove two rigidity theorems for discrete periodic
+Schr\""odinger operators:
+  (1) If real-valued $\Gamma$-periodic functions $V$ and $Y$ satisfy
+$\Delta_{\rm discrete}+V$ and $\Delta_{\rm discrete}+Y$ are Floquet isospectral
+and $Y$ is separable, then $V$ is separable.
+  (2) If complex-valued $\Gamma$-periodic functions $V$ and $Y$ satisfy
+$\Delta_{\rm discrete}+V$ and $\Delta_{\rm discrete}+Y$ are Floquet
+isospectral, and both $V=\bigoplus_{j=1}^rV_j$ and $Y=\bigoplus_{j=1}^r Y_j$
+are separable functions, then, up to a constant, lower dimensional
+decompositions $V_j$ and $Y_j$ are Floquet isospectral, $j=1,2,\cdots,r$.
+  Our theorems extend the results of Kappeler. Our approach is developed from
+the author's recent work on Fermi isospectrality and can be applied to study
+more general lattices.
+",,False,0,The abstract presents mathematical theorems and their possible applications without clear promotional or evaluative language.
+1404.1058,2014-04-03T19:38:53,"  We study the sensitivities of future precision Higgs measurements and
+electroweak observables in probing physics beyond the Standard Model. Using
+effective field theory--appropriate since precision measurements are indirect
+probes of new physics--we examine two well-motivated test cases. One is a
+tree-level example due to a singlet scalar field that enables the first-order
+electroweak phase transition for baryogenesis. The other is a one-loop example
+due to scalar top in the MSSM. We find both Higgs and electroweak measurements
+are sensitive probes of these cases.
+",effective,True,1,"The abstract describes the test cases as “well-motivated” and the measurements as “sensitive probes,” using positive evaluative language to characterize the approach."
+2403.13564,2024-03-20T12:58:21,"  The ever increasing demand for computational power combined with the
+predicted plateau for the miniaturization of existing silicon-based
+technologies has made the search for low power alternatives an industrial and
+scientifically engaging problem. In this work, we explore spintronics-based
+Ising machines as hardware computation accelerators. We start by presenting the
+physical platforms on which this emerging field is being developed, the
+different control schemes and the type of algorithms and problems on which
+these machines outperform conventional computers. We then benchmark these
+technologies and provide an outlook for future developments and use-cases that
+can help them get a running start for integration into the next generation of
+computing devices.
+",,False,1,"The abstract uses promotional framing, including claims that the technologies “outperform conventional computers” and can help gain a “running start” in next-generation computing."
+0805.4006,2008-05-26T21:14:45,"  We study the azimuthal angular dependence of back-to-back di-jet production
+in unpolarized hadron scattering $H_A+H_B \to J_1 + J_2 +X$, arising from the
+product of two Boer-Mulders functions, which describe the transverse spin
+distribution of quarks inside an unpolarized hadron. We find that when the
+di-jet is of two identical quarks ($J_q+J_q$) or a quark-antiquark pair
+($J_q+J_{\bar{q}}$), there is a $\cos \delta \phi$ angular dependence of the
+di-jet, with $\delta \phi=\phi_1-\phi_2$, and $\phi_1$ and $\phi_2$ are the
+azimuthal angles of the two individual jets. In the case of $J_q+J_q$
+production, we find that there is a color factor enhancement in the gluonic
+cross-section, compared with the result from the standard generalized parton
+model. We estimate the $\cos \delta \phi$ asymmetry of di-jet production at
+RHIC, showing that the color factor enhancement in the angular dependent of
+$J_q+J_q$ production will reverse the sign of the asymmetry.
+",,False,0,"The abstract reports theoretical calculations and predictions for particle scattering in a neutral, technical manner."
+2006.14706,2020-06-25T21:18:41,"  Spreadsheets offer a supremely successful and intuitive means of processing
+and exchanging numerical content. Its intuitive ad-hoc nature makes it hugely
+popular for use in diverse areas including business and engineering, yet these
+very same characteristics make it extraordinarily error-prone; many would
+question whether it is suitable for serious analysis or modelling tasks. A
+previous EuSpRIG paper examined the role of Names in increasing solution
+transparency and providing a readable notation to forge links with the problem
+domain. Extensive use was made of CSE array formulas, but it is acknowledged
+that their use makes spreadsheet development a distinctly cumbersome task.
+Since that time, the new dynamic arrays have been introduced and array
+calculation is now the default mode of operation for Excel. This paper examines
+the thesis that their adoption within a more professional development
+environment could replace traditional techniques where solution integrity is
+important. A major advantage of fully dynamic models is that they require less
+manual intervention to keep them updated and so have the potential to reduce
+the attendant errors and risk.
+",important,True,1,"The abstract uses strongly evaluative wording, including “supremely successful,” “hugely popular,” “extraordinarily error-prone,” and “major advantage.”"
+2002.04405,2020-01-27T04:33:02,"  An assistive solution to assess incoming threats (e.g., robbery, burglary,
+gun violence) for homes will enhance the safety of the people with or without
+disabilities. This paper presents ""SafeNet""- an integrated assistive system to
+generate context-oriented image descriptions to assess incoming threats. The
+key functionality of the system includes the detection and identification of
+human and generating image descriptions from the real-time video streams
+obtained from the cameras placed in strategic locations around the house. In
+this paper, we focus on developing a robust model called ""SafeNet"" to generate
+image descriptions. To interact with the system, we implemented a dialog
+enabled interface for creating a personalized profile from face images or
+videos of friends/families. To improve computational efficiency, we apply
+change detection to filter out frames that do not have any activity and use
+Faster-RCNN to detect the human presence and extract faces using Multitask
+Cascaded Convolutional Networks (MTCNN). Subsequently, we apply LBP/FaceNet to
+identify a person. SafeNet sends image descriptions to the users with an MMS
+containing a person's name if any match found or as ""Unknown"", scene image,
+facial description, and contextual information. SafeNet identifies
+friends/families/caregiver versus intruders/unknown with an average F-score
+0.97 and generates image descriptions from 10 classes with an average F-measure
+0.97.
+","key, robust",True,1,"The abstract describes the proposed system as a “robust model” and emphasizes its high F-score and F-measure results, promoting its performance."
+1604.06272,2016-04-18T21:10:28,"  We derive the mass term of the Bardeen metric in the presence of a
+noncommutative geometry induced minimal length. In this setup, the proposal of
+a stable black hole remnant as a candidate to store information is confirmed.
+We consider the possibility of having an extremal configuration with one
+degenerate event horizon and compare different sizes of black hole remnants. As
+a result, once the magnetic charge $g$ of the noncommutative Bardeen solution
+becomes larger, both the minimal nonzero mass $M_0$ and the minimal nonzero
+horizon radius $r_0$ get larger. This means, subsequently, under the condition
+of an adequate amount of $g$, the three parameters $g$, $M_0$, and $r_0$ are in
+a connection with each other linearly. According to our results, a
+noncommutative Bardeen black hole is colder than the noncommutative
+Schwarzschild black hole and its remnant is bigger, so the minimum required
+energy for the formation of such a black hole at particle colliders will be
+larger. We also find a closely similar result for the Hayward solution.
+",,False,0,"The abstract reports properties and comparisons of theoretical black-hole solutions in a descriptive, technical manner."
+1202.2658,2012-02-13T08:50:26,"  We present a new technique to calculate the spectral lags of gamma-ray bursts
+(GRBs). Unlike previous processing methods, we first smooth the light curves of
+gamma-ray bursts in high and low energy bands using the ""Loess"" filter, then,
+we directly define the spectral lags as such to maximize the cross-correlation
+function (CCF) between two smoothed light curves. This method is suitable for
+various shapes of CCF; it effectively avoids the errors caused by manual
+selections for the fitting function and fitting interval. Using the method, we
+have carefully measured the spectral lags of individual pulses contained in
+BAT/Swift gamma-ray bursts with known redshifts, and confirmed the
+anti-correlation between the spectral lag and the isotropy luminosity. The
+distribution of spectral lags can be well fitted by four Gaussian components,
+with the centroids at 0.03 s, 0.09 s, 0.15 s, and 0.21 s, respectively. We find
+that some spectral lags of the multi-peak GRBs seem to evolve with time.
+",,False,1,The abstract promotes a “new technique” and emphasizes that it “effectively avoids” errors associated with manual selection.
+1812.05125,2018-12-12T19:11:52,"  The eternal vertex cover problem is a variant of the classical vertex cover
+problem where a set of guards on the vertices have to be dynamically
+reconfigured from one vertex cover to another in every round of an
+attacker-defender game. The minimum number of guards required to protect a
+graph $G$ from an infinite sequence of attacks is the eternal vertex cover
+number of $G$, denoted by $evc(G)$. It is known that, given a graph $G$ and an
+integer $k$, checking whether $evc(G) \le k$ is NP-hard. However, it is unknown
+whether this problem is in NP or not. Precise value of eternal vertex cover
+number is known only for certain very basic graph classes like trees, cycles
+and grids.
+  For any graph $G$, it is known that $mvc(G) \le evc(G) \le 2 mvc(G)$, where
+$mvc(G)$ is the minimum vertex cover number of $G$. Though a characterization
+is known for graphs for which $evc(G) = 2 mvc(G)$, a characterization of graphs
+for which $evc(G) = mvc(G)$ remained open. Here, we achieve such a
+characterization for a class of graphs that includes chordal graphs and
+internally triangulated planar graphs. For some graph classes including
+biconnected chordal graphs, our characterization leads to a polynomial time
+algorithm to precisely determine $evc(G)$ and to determine a safe strategy of
+guard movement in each round of the game with $evc(G)$ guards.
+  The characterization also leads to NP-completeness results for the eternal
+vertex cover problem for some graph classes including biconnected internally
+triangulated planar graphs. To the best of our knowledge, these are the first
+NP-completeness results known for the problem for any graph class.
+",,False,1,"The authors explicitly emphasize the novelty of their contribution by stating that, to their knowledge, these are the first known NP-completeness results for the problem in any graph class."
+1606.08755,2016-06-28T15:20:43,"  Under coherent interactions, particles undergo correlated collisions with the
+crystal lattice and their motion result in confinement in the fields of atomic
+planes, i.e. particle channeling. Other than coherently interacting with the
+lattice, particles also suffer incoherent interactions with individual nuclei
+and may leave their bounded motion, i.e., they de-channel. This latter is the
+main limiting factor for applications of coherent interactions in
+crystal-assisted particle steering. We experimentally investigated the nature
+of dechanneling of 120 GeV/c $e^{-}$ and $e^{+}$ in a bent silicon crystal at
+H4-SPS external line at CERN. We found out that while channeling efficiency
+differs significantly for $e^{-}$ ($2\pm2$ $\%$) and $e^{+}$ ($54\pm2$ $\%$),
+their nuclear dechanneling length is comparable, $(0.6\pm0.1)$ mm for $e^{-}$
+and $(0.7\pm0.3)$ mm for $e^{+}$. The experimental proof of the equality of the
+nuclear dechanneling length for positrons and electrons is interpreted in terms
+of similar dynamics undergone by the channeled particles in the field of nuclei
+no matter of their charge.
+",,False,0,The abstract reports experimental measurements and their interpretation. The use of “proof” refers to the scientific evidence and is not promotional language.
+0902.1972,2009-02-11T20:07:58,"  We present the Callan-Symanzik-Lifshitz method to approaching the critical
+behaviors of systems with arbitrary competing interactions. Every distinct
+competition subspace in the anisotropic cases define an independent set of
+renormalized vertex parts via normalization conditions with nonvanishing
+distinct masses at zero external momenta. Otherwise, only one mass scale is
+required in the isotropic behaviors. At the critical dimension, we prove: i)
+the existence of the Callan-Symanzik-Lifshitz equations and ii) the
+multiplicative renormalizability of the vertex functions using the inductive
+method. Away from the critical dimension, we utilize the orthogonal
+approximation to compute higher loop Feynman integrals, anisotropic as well as
+isotropic, necessary to get the exponents $\eta_{n}$ and $\nu_{n}$ at least up
+to two-loop level. Moreover, we calculate the latter exactly for isotropic
+behaviors at the same perturbative order. Similarly to the computation in the
+massless formalism, the orthogonal approximation is found to be exact at
+one-loop order. The outcome for all critical exponents matches exactly with
+those computed using the zero mass field-theoretic description renormalized at
+nonvanishing external momenta.
+",critical,True,0,"The term “critical” appears in technical expressions such as “critical behaviors” and “critical dimension,” rather than as an evaluative claim."
+2404.09927,2024-04-15T16:52:53,"  Ultrasound (US) has been widely used in daily clinical practice for screening
+internal organs and guiding interventions. However, due to the acoustic shadow
+cast by the subcutaneous rib cage, the US examination for thoracic application
+is still challenging. To fully cover and reconstruct the region of interest in
+US for diagnosis, an intercostal scanning path is necessary. To tackle this
+challenge, we present a reinforcement learning (RL) approach for planning
+scanning paths between ribs to monitor changes in lesions on internal organs,
+such as the liver and heart, which are covered by rib cages. Structured
+anatomical information of the human skeleton is crucial for planning these
+intercostal paths. To obtain such anatomical insight, an RL agent is trained in
+a virtual environment constructed using computational tomography (CT) templates
+with randomly initialized tumors of various shapes and locations. In addition,
+task-specific state representation and reward functions are introduced to
+ensure the convergence of the training process while minimizing the effects of
+acoustic attenuation and shadows during scanning. To validate the effectiveness
+of the proposed approach, experiments have been carried out on unseen CTs with
+randomly defined single or multiple scanning targets. The results demonstrate
+the efficiency of the proposed RL framework in planning non-shadowed US
+scanning trajectories in areas with limited acoustic access.
+",crucial,True,1,The abstract presents a proposed reinforcement-learning approach and emphasizes its effectiveness and efficiency in planning ultrasound scanning trajectories.
+1404.1680,2014-04-07T07:56:43,"  BICEP2's detection on the primordial B-mode of CMB polarization suggests that
+inflation occurred around GUT scale, with the tensor-to-scalar ratio r~0.2.
+Inspired by this discosvery, we study the topological inflation which was
+driven by a double/single/no well potential. We show that with proper choice of
+parameters, all these three types of topological inflationary models could be
+consistent with the constraints from current observations.
+",,False,0,The abstract describes theoretical models and their consistency with observational constraints in a neutral manner.
+1206.3400,2012-06-15T08:48:41,"  We compare results from the traditional partial wave treatment of deuteron
+electro-disintegration with a new approach that uses three dimensional
+formalism. The new framework for the two-nucleon (2N) system using a complete
+set of isospin - spin states made it possible to construct simple
+implementations that employ a very general operator form of the current
+operator and 2N states.
+",,False,0,The abstract compares two theoretical approaches and describes the construction of a new framework without clearly promotional or exaggerated language.
+2205.15644,2022-05-31T09:34:30,"  Ionospheric effects degrade the quality of radar data, which are critical for
+the precision of the satellite ephemeris produced by space surveillance
+systems; this degradation is especially noticeable for radars such as GRAVES
+that operate in the very high frequency range. This article presents a simple
+and effective method to correct for ionospheric effects, with an evaluation on
+data obtained with GRAVES, the French space surveillance radar. This method
+relies on GPS data, and our evaluation relies on GRAVES and DORIS data. We
+found that the gain in terms of evaluated radial velocity can be as high as
+1.76$\kappa$, where $\kappa$ is the typical root mean square of the noise on
+radial velocity measurements for GRAVES (excluding ionospheric effects): the
+error decreases from 2.60$\kappa$ to 0.83$\kappa$ for daytime satellite
+overhead passes. Our conclusion is that, while this method is very simple to
+implement, it has proven to be a good correction for ionospheric effects in
+practice.
+","critical, effective",True,1,The abstract promotes a “simple and effective method” and concludes that it has proven to be a “good correction” in practice.
+1402.0084,2014-02-01T12:52:55,"  We consider nonlinear parabolic SPDEs of the form $\partial_t u=\Delta u +
+\lambda \sigma(u)\dot w$ on the interval $(0, L)$, where $\dot w$ denotes
+space-time white noise, $\sigma$ is Lipschitz continuous. Under Dirichlet
+boundary conditions and a linear growth condition on $\sigma$, we show that the
+expected $L^2$-energy is of order $\exp[\text{const}\times\lambda^4]$ as
+$\lambda\rightarrow \infty$. This significantly improves a recent result of
+Khoshnevisan and Kim. Our method is very different from theirs and it allows us
+to arrive at the same conclusion for the same equation but with Neumann
+boundary condition. This improves over another result of Khoshnevisan and Kim.
+",,False,1,"The abstract repeatedly emphasizes improvements over previous work, stating that the result “significantly improves” earlier findings and that the method allows the authors to improve another result."
+2007.06312,2020-07-13T11:11:17,"  The success of machine learning methods for computer vision tasks has driven
+a surge in computer assisted prediction for medicine and biology. Based on a
+data-driven relationship between input image and pathological classification,
+these predictors deliver unprecedented accuracy. Yet, the numerous approaches
+trying to explain the causality of this learned relationship have fallen short:
+time constraints, coarse, diffuse and at times misleading results, caused by
+the employment of heuristic techniques like Gaussian noise and blurring, have
+hindered their clinical adoption.
+  In this work, we discuss and overcome these obstacles by introducing a
+neural-network based attribution method, applicable to any trained predictor.
+Our solution identifies salient regions of an input image in a single
+forward-pass by measuring the effect of local image-perturbations on a
+predictor's score. We replace heuristic techniques with a strong neighborhood
+conditioned inpainting approach, avoiding anatomically implausible, hence
+adversarial artifacts. We evaluate on public mammography data and compare
+against existing state-of-the-art methods. Furthermore, we exemplify the
+approach's generalizability by demonstrating results on chest X-rays. Our
+solution shows, both quantitatively and qualitatively, a significant reduction
+of localization ambiguity and clearer conveying results, without sacrificing
+time efficiency.
+","unprecedented, state-of-the-art",True,1,"The abstract uses strong promotional claims, including “unprecedented accuracy,” “strong neighborhood conditioned inpainting,” and a “significant reduction” in localization ambiguity."
+1108.5675,2011-08-29T17:57:41,"  We study the binary fraction of the globular cluster M10 (NGC 6254) as a
+function of radius from the cluster core to the outskirts, by means of a quan-
+titative analysis of the color distribution of stars relative to the fiducial
+main sequence. By taking advantage of two data-sets, acquired with the Advanced
+Camera for Survey and the Wide Field Planetary Camera 2 on board the Hubble
+Space Telescope, we have studied both the core and the external regions of the
+cluster. The binary fraction is found to decrease from 14% within the core, to
+1.5% in a region between 1 and 2 half-mass radii from the cluster centre. Such
+a trend and the derived values are in agreement with previous results ob-
+tained in clusters of comparable total magnitude. The estimated binary fraction
+is sufficient to account for the suppression of mass segregation observed in
+M10, without any need to invoke the presence of an intermediate-mass black hole
+in its centre.
+",advanced,True,0,“Advanced” is part of the proper name “Advanced Camera for Surveys.” The abstract otherwise reports observational results in a neutral manner.
+1407.4585,2014-07-17T07:22:28,"  Polarized absorption spectra of single-crystal Nd0.5Gd0.5Fe3(BO3)4 were
+studied in the region of transition 4I9/2-(4G5/2+2G7/2) in Nd3+ ion as a
+function of temperature (2-34 K) and magnetic field (0-65 kOe). Spectra of
+natural circular dichroism were measured in the range of 5-40 K. It was found
+out that the local magnetic properties in vicinity of the excited ion
+substantially depend on its state. In particular, a weak ferromagnetic moment
+appears in some excited states. It was found out that selection rules for
+electron transitions in magnetically ordered state substantially deviate from
+those in paramagnetic state of the crystal. They are different for different
+transitions and they are very sensitive to orientation of the sublattice
+magnetic moment relative to the light polarization. In the spectrum of the
+natural circular dichroism, the transition is revealed which is not observed in
+the absorption spectrum.
+",,False,0,The abstract reports measured spectral properties and their dependence on physical conditions without clear promotional language.
+0804.2350,2008-04-15T10:26:44,"  We determine the mass and strength of the scalar meson from NN scattering
+data by renormalizing the One Boson Exchange Potential. This procedure provides
+a great insensitivity to the unknown short distance interaction making the
+vector mesons marginally important and allowing for SU(3) couplings in the 1S0
+channel. The scalar meson parameters are tightly constrained by low energy np.
+We discuss whether this scalar should be compared to the recent findings based
+on the Roy equations analysis of pipi scattering.
+",important,True,0,"The phrase “marginally important” is used in a technical discussion of scalar-meson parameters, not to promote the research."
+1212.0512,2012-12-03T20:00:03,"  The Valiron-Titchmarsh theorem on asymptotic behavior of entire functions
+with negative zeros is extended to subharmonic functions in $\mathbb{R}^n,
+n\geq 3$. We also show that the existence of the limit $\lim_{\rti} \frac{\log
+u(r)}{N(r)}$, where $N(r)$ is the averaged counting function of a subharmonic
+function $u$ with the associated masses on a ray implies the regular asymptotic
+behavior separately for $u$ and for $N$.
+",,False,0,"The abstract states mathematical extensions and asymptotic results in a neutral, technical manner."
+1601.00357,2016-01-04T01:03:30,"  Photometric surveys produce large-area maps of the galaxy distribution, but
+with less accurate redshift information than is obtained from spectroscopic
+methods. Modern photometric redshift (photo-z) algorithms use galaxy
+magnitudes, or colors, that are obtained through multi-band imaging to produce
+a probability density function (PDF) for each galaxy in the map. We used
+simulated data to study the effect of using different photo-z estimators to
+assign galaxies to redshift bins in order to compare their effects on angular
+clustering and galaxy bias measurements. We found that if we use the entire
+PDF, rather than a single-point (mean or mode) estimate, the deviations are
+less biased, especially when using narrow redshift bins. When the redshift bin
+widths are $\Delta z=0.1$, the use of the entire PDF reduces the typical
+measurement bias from 5%, when using single point estimates, to 3%.
+",,False,0,The abstract reports a quantitative comparison of redshift estimators and measurement bias without clearly promotional wording.
+0910.5499,2009-10-28T21:35:04,"  In correlated electron materials, electrons often self-organize and form a
+variety of patterns with potential ordering of charges, spins, and orbitals,
+which are believed to be closely connected to many novel properties of these
+materials including superconductivity, metal-insulator transitions, and the CMR
+effect. How these real-space patterns affect the conductivity and other
+properties of materials (which are usually described in momentum space) is one
+of the major challenges of modern condensed matter physics. Moreover, although
+the presence of static stripes is indisputable, the existence (and potential
+impacts) of fluctuating stripes in such compounds is a subject of great debate.
+Here we present the electronic excitations of
+La$_{2-2x}$Sr$_{1+2x}$Mn$_{2}$O$_{7}$ (x ~ 0.59) probed by angle-resolved
+photoemission (ARPES), from which we demonstrate that a novel type of ordering,
+termed bi-stripes, can exhibit either static or fluctuating order as a function
+of temperature. We found that the static bi-stripe order is especially damaging
+to electrical conductivity, completely localizing the electrons in the
+bi-stripe regions, while the fluctuating stripes can coexist with mobile
+carriers. This physics drives a novel phase transition with colossal
+conductivity changes as a function of temperature. Our finding suggests that
+quantum stripes can give rise to electronic properties significantly different
+from their static counterparts. Inducing transition between them can turn on
+remarkable electronic phenomena, enriching our understanding of correlated
+electron systems as well as opening a window for potential applications in
+electronic devices.
+",novel,True,1,"The abstract emphasizes novelty through “novel type of ordering” and “novel phase transition,” and uses evaluative language such as “remarkable electronic phenomena.”"
+2203.16021,2022-03-30T03:00:59,"  The aim of this talk is to derive two constraints imposed by supersymmetry
+for a class of heterotic Landau-Ginzburg models with nonholomorphic
+superpotentials. One of these constraints relates the nonholomorphic parameters
+of the superpotential to the Hermitian curvature. Various special cases of this
+constraint have been used to establish properties of Mathai-Quillen form
+analogues which arise in the corresponding heterotic Landau-Ginzburg models.
+The other constraint was not anticipated from studies of Mathai-Quillen form
+analogues.
+",,False,0,"The abstract notes that one constraint was not anticipated, but otherwise presents theoretical results without clear promotional or self-evaluative language."
+0909.2931,2009-09-16T06:58:27,"  Exact and approximate expressions are established for dissipation, the power
+of the shear stress at the wall and the boundary layer thickness corresponding
+to the motion of an Oldroyd-B fluid induced by a constantly accelerating plate.
+The similar expressions for Maxwell, Newtonian and second grade fluids,
+performing the same motion, are obtained as limiting cases of our general
+results. The specific features of the four models are emphasized by means of
+the asymptotic approximations.
+",,False,0,"The abstract presents exact and approximate mathematical expressions for fluid motion in a neutral, descriptive manner."
+2002.04782,2020-02-12T03:39:19,"  In this paper, we discuss a proof system $\mathsf{NGL}$ for the logic
+$\mathbf{GL}$ of provability, which is equipped with an $\omega$-rule. We show
+the three classes of transitive Kripke frames, the class which strongly
+validates the $\omega$-rule, the class which weakly validates the
+$\omega$-rule, and the class which is defined by the L\""{o}b formula, are
+mutually different, while all of them characterize $\mathbf{GL}$. This gives an
+example of a proof system $P$ and a class $C$ of Kripke frames such that $P$ is
+sound with respect to $C$ but the soundness cannot be proved by simple
+induction on the height of the derivations in $P$. We also show Kripke
+completeness of $\mathsf{NGL}$ in an algebraic manner. As a corollary, we show
+that the class of modal algebras which is defined by equations $\Box
+x\leq\Box\Box x$ and $\bigwedge_{n\in\omega}\Diamond^{n}1=0$ is not a variety.
+",,False,0,"The abstract describes a proof system and its logical properties using technical terminology, without clear promotional language."
+1610.08319,2016-10-26T13:27:50,"  Electric charge detection by atomic force microscopy (AFM) with single-
+electron resolution (e-EFM) is a promising way to investigate the electronic
+level structure of individual quantum dots (QD). The oscillating AFM tip
+modulates the energy of the QDs, causing single electrons to tunnel between QDs
+and an electrode. The resulting oscillating electrostatic force changes the
+resonant frequency and damping of the AFM cantilever, enabling electrometry
+with a single-electron sensitivity. Quantitative electronic level spectroscopy
+is possible by sweeping the bias voltage. Charge stability diagram can be
+obtained by scanning the AFM tip around the QD. e-EFM technique enables to
+investigate individual colloidal nanoparticles and self- assembled QDs without
+nanoscale electrodes. e-EFM is a quantum electromechanical system where the
+back-action of a tunneling electron is detected by AFM; it can also be
+considered as a mechanical analog of admittance spectroscopy with a radio
+frequency resonator, which is emerging as a promising tool for quantum state
+readout for quantum computing. In combination with the topography imaging
+capability of the AFM, e-EFM is a powerful tool for investigating new nanoscale
+material systems which can be used as quantum bits.
+","powerful, promising",True,1,"The abstract repeatedly describes the technique as “promising” and “powerful,” explicitly emphasizing its potential and usefulness for investigating nanoscale systems."
+2311.11170,2023-11-18T21:22:33,"  In previous studies [1, 2, 3] the possible existence dark matter admixed
+pulsar have been discussed based on three different dark matter density
+profiles, Singular Isothermal Sphere density profile, Universal Rotational
+Curve density profile and Navarro-Frenk-White density profile. They have been
+used to discuss the pulsars present in our Milky Way galaxy as well as some
+satellite dwarf galaxies of Milky Way. In this article we use the Universal
+Rotational Curve (URC) dark matter density profile to observe similar effects
+on galaxies M31 and M87. These study hold significant importance, as now it can
+be concluded that there is a fair possibility of presence of dark matter
+admixed pulser in M31 and M87 galaxies as well.
+",,False,1,The abstract explicitly claims that the study has “significant importance” and emphasizes the potential implications of its findings.
+1903.11082,2019-03-26T18:00:05,"  We present a Bayesian full-spectral-fitting analysis of 75 massive ($M_* >
+10^{10.3} M_\odot$) UVJ-selected galaxies at redshifts of $1.0 < z < 1.3$,
+combining extremely deep rest-frame ultraviolet spectroscopy from VANDELS with
+multi-wavelength photometry. By the use of a sophisticated physical plus
+systematic uncertainties model, constructed within the Bagpipes code, we place
+strong constraints on the star-formation histories (SFHs) of individual
+objects. We firstly constrain the stellar mass vs stellar age relationship,
+finding a steep trend towards earlier average formation with increasing stellar
+mass of $1.48^{+0.34}_{-0.39}$ Gyr per decade in mass, although this shows
+signs of flattening at $M_* > 10^{11} M_\odot$. We show that this is consistent
+with other spectroscopic studies from $0 < z < 2$. This relationship places
+strong constraints on the AGN-feedback models used in cosmological simulations.
+We demonstrate that, although the relationships predicted by Simba and
+IllustrisTNG agree well with observations at $z=0.1$, they are too shallow at
+$z=1$, predicting an evolution of $<0.5$ Gyr per decade in mass. Secondly, we
+consider the connections between green-valley, post-starburst and quiescent
+galaxies, using our inferred SFH shapes and the distributions of galaxy
+physical properties on the UVJ diagram. The majority of our lowest-mass
+galaxies ($M_* \sim 10^{10.5} M_\odot$) are consistent with formation in recent
+($z<2$), intense starburst events, with timescales of $\lesssim500$ Myr. A
+second class of objects experience extended star-formation epochs before
+rapidly quenching, passing through both green-valley and post-starburst phases.
+The most massive galaxies in our sample are extreme systems: already old by
+$z=1$, they formed at $z\sim5$ and quenched by $z=3$. However, we find evidence
+for their continued evolution through both AGN and rejuvenated star-formation
+activity.
+",sophisticated,True,0,“Sophisticated” describes the structure of the physical model. The abstract mainly reports constraints and comparisons with observations and simulations without clearly promotional language.
+2407.14893,2024-07-20T14:45:27,"  We prove a Pucci-Serrin conjecture on critical dimensions under a uniform
+bound on the energy. The method is based on the analysis of the Green's
+function of polyharmonic operators with ""almost"" Hardy potential.
+",critical,True,0,"“Critical dimensions” is a technical mathematical expression referring to the conjecture, not an evaluative description of the research."
+1910.05152,2019-10-11T13:03:04,"  In this work negative-ion production on the surface of a sample negatively DC
+biased in a hydrogen plasma is studied. The negative ions created under the
+positive ion bombardment are accelerated towards the plasma, self-extracted and
+detected according to their energy and mass, by a mass spectrometer placed in
+front of the sample. The use of a pulsed bias allows applying a quasi-DC bias
+on insulating material during a short period of time and offers the possibility
+to extend the measurement method to nonconductive samples. The pulsed-bias
+tests were performed first with Highly Oriented Pyrolitic Graphite (HOPG), a
+conductive material, to demonstrate the feasibility of the method. By changing
+the pulsed-bias frequency it was possible to obtain HOPG material with
+different hydrogen surface coverages and hence different surface states leading
+to an increase of negative-ion production by up to 30-50% as compared to the
+continuous bias case. To establish a protocol for insulating materials, charge
+accumulation on the surface during the bias pulse and influence of the bias
+duration and frequency were explored using microcrystalline diamond (MCD) thin
+layers. By using a pulse short enough (10 $\mu$s) at 1 kHz frequency, it has
+been possible to measure negative-ions on MCD sample at a quasi-constant
+surface bias of 130 V, with only 1 V variation during the measurement.
+Negative-ion surface production on MCD has been studied in pulsed mode with
+surface temperature from room temperature to 800{\textdegree}C. It is shown
+that pulsing the bias and increasing the temperature allows limiting defect
+creation on MCD which is favorable for negative-ion production. Consequently,
+at 400{\textdegree}C the yield on MCD in pulsed mode is one order of magnitude
+higher than the yield on HOPG in continuous mode at room temperature.
+",,False,0,The abstract reports experimental procedures and a quantitative increase in ion yield. The result is presented descriptively rather than through clearly promotional language.
+1706.02959,2017-06-09T14:07:21,"  In the past fifteen years mathematical models for microelectromechanical
+systems (MEMS) have been the subject of several studies, in particular due to
+the interesting qualitative properties they feature. Still most research is
+devoted to an illustrative, but simplified model which is deduced from a more
+complex model when the aspect ratio of the device vanishes, the so-called
+vanishing (or small) aspect ratio model. The analysis of the aforementioned
+complex model involving a moving boundary has started only recently and an
+outlook of the results obtained so far in this direction is provided in this
+survey.
+",,False,0,The phrase “interesting qualitative properties” is a mild descriptive expression in a survey abstract. The overall text does not clearly promote a specific contribution.
+1805.10691,2018-05-27T21:27:52,"  The emergence and understanding of new design paradigms that exploit flow
+induced mechanical instabilities for propulsion or energy harvesting demands
+robust and accurate flow structure interaction numerical models. In this
+context, we develop a novel two dimensional algorithm that combines a Vortex
+Particle-Mesh (VPM) method and a Multi-Body System (MBS) solver for the
+simulation of passive and actuated structures in fluids. The hydrodynamic
+forces and torques are recovered through an innovative approach which crucially
+complements and extends the projection and penalization approach of Coquerelle
+et al. and Gazzola et al. The resulting method avoids time consuming
+computation of the stresses at the wall to recover the force distribution on
+the surface of complex deforming shapes. This feature distinguishes the
+proposed approach from other VPM formulations. The methodology was verified
+against a number of benchmark results ranging from the sedimentation of a 2D
+cylinder to a passive three segmented structure in the wake of a cylinder. We
+then showcase the capabilities of this method through the study of an energy
+harvesting structure where the stocking process is modeled by the use of
+damping elements.
+","novel, innovative, robust",True,1,"The abstract strongly promotes its contribution through “novel” and “innovative” approaches, describes the model as “robust,” and emphasizes the capabilities of the proposed method."
+2101.12342,2021-01-29T01:20:24,"  Recent efforts have focused on providing a systematic analysis of syntrophic
+microbial growth yields. These biokinetic parameters are key to developing an
+accurate mathematical description of the anaerobic digestion process. The
+agreement between experimentally determined growth yields and those obtained
+from bioenergetic estimations is therefore of great interest. Considering five
+important syntrophic groups, including acetoclastic and hydrogenotrophic
+methanogens, as well as propionate, butyrate and lactate oxidizers, previous
+findings suggest that measured and estimated growth yields were consistent only
+for acetoclastic methanogens. A re-analysis revealed that data are also
+consistent for lactate oxidizers and hydrogenotrophic methanogens, whereas the
+limited data available for propionate and butyrate oxidizers are unsupportive
+of firm conclusions. These results highlight pertinent challenges in the
+analysis of microbial syntrophy and encourage more accurate measurements of
+syntrophic microbial growth yields in the future.
+","important, key",True,0,“Key” and “important” describe parameters and research groups in a technical context. The abstract identifies challenges but does not clearly promote a proposed contribution.
+1805.08077,2018-05-18T16:50:16,"  In the classical framework, the Navier-Stokes-Fourier equations are obtained
+through the linear uncoupled thermodynamic force-flux relations which guarantee
+the non-negativity of the entropy production. However, the conventional
+thermodynamic description is only valid when the Knudsen number is sufficiently
+small. Here, it is shown that the range of validity of the
+Navier-Stokes-Fourier equations can be extended by incorporating the nonlinear
+coupling among the thermodynamic forces and fluxes. The resulting system of
+conservation laws closed with the coupled constitutive relations is able to
+describe many interesting rarefaction effects, such as Knudsen paradox,
+transpiration flows, thermal stress, heat flux without temperature gradients,
+etc., which can not be predicted by the classical Navier-Stokes-Fourier
+equations. For this system of equations, a set of phenomenological boundary
+conditions, which respect the second law of thermodynamics, is also derived.
+Some of the benchmark problems in fluid mechanics are studied to show the
+applicability of the derived equations and boundary conditions.
+",,False,0,The phrase “interesting rarefaction effects” refers to physical phenomena. The abstract otherwise describes theoretical extensions and applications in a technical manner.
+2109.02470,2021-08-20T03:56:00,"  Recently, cosmic ray muons have been considered as a potential high energy
+radiation probe for monitoring and interrogation of dense, well-shielded
+special nuclear materials (SNM). Due to their high-penetrative nature, cosmic
+ray muons can easily penetrate shielded nuclear materials with minimal
+absorption and with leaving the target objects intact. However, despite the
+potential benefits from using cosmic ray muons for SNM monitoring, their
+widespread application has been limited for various reasons, including
+relatively low cosmic ray muon flux at sea level and the difficulty of
+measuring muon momentum in the field which can increase resolution and reduce
+measurement time. In this work, we explore in detail the effect of cosmic ray
+muon momentum measurement, focusing specifically on SNM monitoring
+applications. Three different types of SNMs (HEU, LEU, and Pu) surrounded by
+lead shielding with five different thicknesses (0, 5, 10, 20, and 30 cm), are
+analyzed using Monte Carlo simulation for three momentum measurement resolution
+levels (perfect, limited, and absent). 1000 muons were generated in the
+simulation which translates to 4 minutes of measurement time for a standard
+cargo container. We found that it is possible to identify and separate HEU,
+LEU, and Pu with high accuracy (> 3 s.d.) when using muon momentum measurement
+(perfect and limited) even when 30 cm-thick lead shielding was used. Currently,
+it is not possible to identify or separate the SNMs with 30 cm thick lead
+shielding without muon momentum knowledge. Our results show that the effect of
+measuring muon momentum can be significant and can result in reduced
+measurement times by a factor of 3 to 4 and/or improved monitoring and imaging
+resolution.
+",,False,1,"The abstract emphasizes the benefits of momentum measurement through claims of high accuracy, significant effects, reduced measurement times, and improved monitoring and imaging resolution."
+2005.05830,2020-05-12T14:45:04,"  We extend the second part of \cite{Bre20} on the uniqueness of ancient
+$\kappa$-solutions to higher dimensions. In dimensions $n \geq 4$, an ancient
+$\kappa$-solution is a nonflat, complete, ancient solution of the Ricci flow
+that is uniformly PIC and weakly PIC2; has bounded curvature; and is
+$\kappa$-noncollapsed. We show that the only noncompact ancient
+$\kappa$-solutions up to isometry are a family of shrinking cylinders, a
+quotient thereof, or the Bryant soliton.
+",,False,0,The abstract presents a mathematical classification result for ancient solutions without clear promotional or evaluative language.
+2405.16646,2024-05-26T17:52:58,"  The sparsely gated mixture of experts (MoE) architecture sends different
+inputs to different subnetworks, i.e., experts, through trainable routers. MoE
+reduces the training computation significantly for large models, but its
+deployment can be still memory or computation expensive for some downstream
+tasks. Model pruning is a popular approach to reduce inference computation, but
+its application in MoE architecture is largely unexplored. To the best of our
+knowledge, this paper provides the first provably efficient technique for
+pruning experts in finetuned MoE models. We theoretically prove that
+prioritizing the pruning of the experts with a smaller change of the routers l2
+norm from the pretrained model guarantees the preservation of test accuracy,
+while significantly reducing the model size and the computational requirements.
+Although our theoretical analysis is centered on binary classification tasks on
+simplified MoE architecture, our expert pruning method is verified on large
+vision MoE models such as VMoE and E3MoE finetuned on benchmark datasets such
+as CIFAR10, CIFAR100, and ImageNet.
+",,False,1,The abstract explicitly claims a “first provably efficient technique” and emphasizes guaranteed accuracy preservation and significant reductions in model size and computational requirements.
+2202.09558,2022-02-19T09:23:23,"  The appearance of tracks, close to classical orbits, left by charged quantum
+particles propagating inside a detector, such as a cavity periodically
+illuminated by light pulses, is studied for a family of idealized models. In
+the semi-classical regime, which is reached when one considers highly energetic
+particles, we present a detailed, mathematically rigorous analysis of this
+phenomenon. If the Hamiltonian of the particles is quadratic in position- and
+momentum operators, as in the examples of a freely moving particle or a
+particle in a homogeneous external magnetic field, we show how symmetries, such
+as spherical symmetry, of the initial state of a particle are broken by tracks
+consisting of infinitely many approximately measured particle positions and
+how, in the classical limit, the initial position and velocity of a classical
+particle trajectory can be reconstructed from the observed particle track.
+",rigorous,True,0,“Mathematically rigorous analysis” describes the formal nature of the analysis and is used in a technical context rather than as promotional language.
+1703.08849,2017-03-26T17:00:56,"  In any network, the interconnection of nodes by means of geodesics and the
+number of geodesics existing between nodes are important. There exists a class
+of centrality measures based on the number of geodesics passing through a
+vertex. Betweenness centrality indicates the betweenness of a vertex or how
+often a vertex appears on geodesics between other vertices. It has wide
+applications in the analysis of networks. Consider $GP(n,k)$. For each $n$ and
+$k \,(n > 2k)$, the generalized Petersen graph $GP ( n , k )$ is a trivalent
+graph with vertex set $\{ u_ i ,\, v_ i \,|\, 0 \leq i \leq n - 1 \}$ and edge
+set $\{ u_ i u_ {i + 1} , u_ i v _i , v_ i v_{ i + k}\, |\, 0\leq i \leq n - 1,
+\hbox{ subscripts reduced modulo } n \}$. There are three kinds of edges namely
+outer edges, spokes and inner edges. The outer vertices generate an $n$-cycle
+called outer cycle and inner vertices generate one or more inner cycles. In
+this paper, we consider $GP(n,2)$ and find expressions for the number of
+geodesics and betweenness centrality.
+",important,True,0,“Important” describes the role of geodesics in network analysis. The abstract otherwise presents mathematical definitions and results neutrally.
+1908.09791,2019-08-26T16:46:23,"  We address the challenging problem of efficient inference across many devices
+and resource constraints, especially on edge devices. Conventional approaches
+either manually design or use neural architecture search (NAS) to find a
+specialized neural network and train it from scratch for each case, which is
+computationally prohibitive (causing $CO_2$ emission as much as 5 cars'
+lifetime) thus unscalable. In this work, we propose to train a once-for-all
+(OFA) network that supports diverse architectural settings by decoupling
+training and search, to reduce the cost. We can quickly get a specialized
+sub-network by selecting from the OFA network without additional training. To
+efficiently train OFA networks, we also propose a novel progressive shrinking
+algorithm, a generalized pruning method that reduces the model size across many
+more dimensions than pruning (depth, width, kernel size, and resolution). It
+can obtain a surprisingly large number of sub-networks ($> 10^{19}$) that can
+fit different hardware platforms and latency constraints while maintaining the
+same level of accuracy as training independently. On diverse edge devices, OFA
+consistently outperforms state-of-the-art (SOTA) NAS methods (up to 4.0%
+ImageNet top1 accuracy improvement over MobileNetV3, or same accuracy but 1.5x
+faster than MobileNetV3, 2.6x faster than EfficientNet w.r.t measured latency)
+while reducing many orders of magnitude GPU hours and $CO_2$ emission. In
+particular, OFA achieves a new SOTA 80.0% ImageNet top-1 accuracy under the
+mobile setting ($<$600M MACs). OFA is the winning solution for the 3rd Low
+Power Computer Vision Challenge (LPCVC), DSP classification track and the 4th
+LPCVC, both classification track and detection track. Code and 50 pre-trained
+models (for many devices & many latency constraints) are released at
+https://github.com/mit-han-lab/once-for-all.
+","novel, state-of-the-art",True,1,"The abstract contains extensive promotional language, including “novel,” “surprisingly large,” “outperforms state-of-the-art,” “new SOTA,” and “winning solution.”"
+1805.07476,2018-05-18T23:35:14,"  We apply neural nets with ReLU gates in online reinforcement learning. Our
+goal is to train these networks in an incremental manner, without the
+computationally expensive experience replay. By studying how individual neural
+nodes behave in online training, we recognize that the global nature of ReLU
+gates can cause undesirable learning interference in each node's learning
+behavior. We propose reducing such interferences with two efficient input
+transformation methods that are geometric in nature and match well the
+geometric property of ReLU gates. The first one is tile coding, a classic
+binary encoding scheme originally designed for local generalization based on
+the topological structure of the input space. The second one (EmECS) is a new
+method we introduce; it is based on geometric properties of convex sets and
+topological embedding of the input space into the boundary of a convex set. We
+discuss the behavior of the network when it operates on the transformed inputs.
+We also compare it experimentally with some neural nets that do not use the
+same input transformations, and with the classic algorithm of tile coding plus
+a linear function approximator, and on several online reinforcement learning
+tasks, we show that the neural net with tile coding or EmECS can achieve not
+only faster learning but also more accurate approximations. Our results
+strongly suggest that geometric input transformation of this type can be
+effective for interference reduction and takes us a step closer to fully
+incremental reinforcement learning with neural nets.
+",effective,True,1,"The abstract emphasizes the benefits of the proposed methods, claiming faster learning, more accurate approximations, and effective interference reduction."
+2403.00042,2024-02-29T14:13:42,"  In this paper,we have investigated three external fields interacting with the
+four-level atomic system described by the density-matrix approach.The atomic
+system exhibits left-handedness with zero absorption as well as large negative
+refractive index.Varying the parameters of the three external fields,the
+properties of zero absorption,large negative refractive index from the atomic
+system keep unvarying.Our scheme proposes an approach to obtain negative
+refractive medium with zero absorption. The zero absorption property of atomic
+system may be used to amplify the evanescent waves that have been lost in the
+imaging by traditional lenses.And a slab fabricated by the left-handed atomic
+system may be an ideal candidate for designing perfect lenses.
+",,False,1,"The abstract describes the proposed system as an “ideal candidate” for designing perfect lenses, positively emphasizing its potential application."
+1903.00626,2019-03-02T05:27:21,"  This paper studies the secrecy performance of multiple-input multiple-output
+(MIMO) wiretap channels, also termed as multiple-input multiple-output
+multiple-eavesdropper (MIMOME) channels, under transmit antenna selection (TAS)
+and BPSK/QPSK modulations. In the main channel between the transmitter and the
+legitimate receiver, a single transmit antenna is selected to maximizes the
+instantaneous Signal to Noise Ratio (SNR) at the receiver. At the receiver and
+the eavesdropper, selection combination (SC) is utilized. By assuming Rayleigh
+flat fading, we first derive the closed-form approximated expression for the
+ergodic secrecy rate when the channel state information of the eavesdropper
+(CSIE) is available at the transmitter. Next, analytical formulas for the
+approximated and asymptotic secrecy outage probability (SOP) are also developed
+when CSIE is unavailable. Besides theoretical derivations, simulation results
+are provided to demonstrate the approximation precision of the derived results.
+Furthermore, the asymptotic results reveal that the secrecy diversity order
+degrades into 0 due to the finitealphabet inputs, which is totally different
+from that driven by the Gaussian inputs.
+",,False,0,"The abstract presents analytical derivations and simulation results for secrecy performance in a technical, descriptive manner."
+2202.02071,2022-02-04T10:53:37,"  Traditional Byzantine Fault Tolerance (BFT) state machine replication
+protocols assume a partial synchrony model, leading to a design where a leader
+replica drives the protocol and is replaced after a timeout. Recently, we
+witnessed a surge of asynchronous BFT protocols that use randomization to
+remove the assumptions of bounds on message delivery times, making them more
+resilient to adverse network conditions. However, these protocols still fall
+short of being practical across a broad range of scenarios due to their cubic
+communication costs, use of expensive primitives, and overall protocol
+complexity. In this paper, we present Alea-BFT, the first asynchronous BFT
+protocol to achieve quadratic communication complexity, allowing it to scale to
+large networks. Alea-BFT brings the key design insight from classical protocols
+of concentrating part of the work on a single designated replica, and
+incorporates this principle in a two stage pipelined design, with an efficient
+broadcast led by the designated replica followed by an inexpensive binary
+agreement. We evaluated our prototype implementation across 10 sites in 4
+continents, and our results show significant scalability gains from the
+proposed design.
+",key,True,1,The abstract promotes the proposed protocol as the “first” to achieve quadratic communication complexity and emphasizes efficient operation and significant scalability gains.
+1509.02785,2015-09-09T14:09:20,"  Motivated by the current constraints on the epoch of reionisation from recent
+cosmic microwave background observations, ionising background measurements of
+star-forming galaxies, and low redshifts line-of-sight probes, we propose a new
+data-motivated parameterisation of the history of the average ionisation
+fraction. This parameterisation describes a flexible redshift-asymmetric
+reionisation process in two regimes that is capable of fitting all the current
+constraints.
+",,False,1,The abstract presents a “new” parameterization and emphasizes its flexibility and capability to fit all current constraints.
+2404.17043,2024-04-25T21:08:28,"  We present a JWST MIRI/MRS spectrum (5-27 $\mathrm{\mu}$m) of the Type Ia
+supernova (SN Ia), SN 2021aefx at $+415$ days past $B$-band maximum. The
+spectrum, which was obtained during the iron-dominated nebular phase, has been
+analyzed in combination with previous JWST observations of SN 2021aefx, to
+provide the first JWST time series analysis of an SN Ia. We find the temporal
+evolution of the [Co III] 11.888 $\mathrm{\mu}$m feature directly traces the
+decay of $^{56}$Co. The spectra, line profiles, and their evolution are
+analyzed with off-center delayed-detonation models. Best fits were obtained
+with White Dwarf (WD) central densities of $\rho_c=0.9-1.1\times 10^9$g
+cm$^{-3}$, a WD mass of M$_{\mathrm{WD}}$=1.33-1.35M$_\odot$, a WD magnetic
+field of $\approx10^6$G, and an off-center deflagration-to-detonation
+transition at $\approx$ 0.5 $M_\odot$ seen opposite to the line of sight of the
+observer (-30). The inner electron capture core is dominated by energy
+deposition from $\gamma$-rays whereas a broader region is dominated by positron
+deposition, placing SN 2021aefx at +415 d in the transitional phase of the
+evolution to the positron-dominated regime. The formerly `flat-tilted' profile
+at 9 $\mathrm{\mu}$m now has significant contribution from [Ni IV], [Fe II],
+and [Fe III] and less from [Ar III], which alters the shape of the feature as
+positrons excite mostly the low-velocity Ar. Overall, the strength of the
+stable Ni features in the spectrum is dominated by positron transport rather
+than the Ni mass. Based on multi-dimensional models, our analysis is consistent
+with a single-spot, close-to-central ignition with an indication for a
+pre-existing turbulent velocity field, and excludes a multiple-spot, off-center
+ignition.
+",,False,1,The abstract highlights the novelty of the contribution by describing it as the “first JWST time series analysis” of a Type Ia supernova.
+2009.09990,2020-09-21T16:14:52,"  Much of modern society is founded on orchestrating institutions that produce
+social goods by fostering motivated teams, pitting them against each other, and
+distributing the fruits of the arms races that ensue. However, even when the
+""market maker"" is willing and able to maintain parity between teams, it may
+fail to maintain a level playing field, as some teams acquire enough advantage
+within the system to gain influence over it and institutionalize their
+advantage. Using outcomes of over 60,000 games from four professional
+basketball leagues and more than 100 years' worth of seasons, we compute the
+evolving rate of transitivity violations (A>B, B>C, but C>A) to measure the
+ability of leagues to maintain parity between teams, and support the efficient
+generation and distribution of innovation. Comparing against a baseline of
+randomly permuted outcomes, we find that basketball has become less competitive
+over time, suggesting that teams diverge in performance, and reflecting a
+possible failure of market makers to tame their overpowered teams. Our results
+suggest that rich-get-richer dynamics are so pernicious that they can even
+emerge under the watch of a powerful administrator that is motivated to prevent
+them.
+",powerful,True,0,"“Powerful” describes an administrator's influence over a system, not the quality or impact of the research. The abstract's claims are otherwise presented analytically."
+2007.05962,2020-07-12T11:37:17,"  Reconstructing a system Hamiltonian through measurements on its eigenstates
+is an important inverse problem in quantum physics. Recently, it was shown that
+generic many-body local Hamiltonians can be recovered by local measurements
+without knowing the values of the correlation functions. In this work, we
+discuss this problem in more depth for different systems and apply the
+supervised learning method via neural networks to solve it. For low-lying
+eigenstates, the inverse problem is well-posed, neural networks turn out to be
+efficient and scalable even with a shallow network and a small data set. For
+middle-lying eigenstates, the problem is ill-posed, we present a modified
+method based on transfer learning accordingly. Neural networks can also
+efficiently generate appropriate initial points for numerical optimization
+based on the BFGS method.
+","important, scalable",True,1,"The abstract describes neural networks as efficient and scalable for solving the inverse problem, positively emphasizing the method's practical performance."
+2306.16492,2023-06-28T18:32:25,"  Photonic integrated circuits based on Lithium Niobate have demonstrated the
+vast capabilities afforded by material with a high Pockels coefficient,
+allowing linear and high-speed modulators operating at CMOS voltage levels for
+applications ranging from data-center communications and photonic accelerators
+for AI. However despite major progress, the industrial adoption of this
+technology is compounded by the high cost per wafer. Here we overcome this
+challenge and demonstrate a photonic platform that satisfies the dichotomy of
+allowing scalable manufacturing at low cost, while at the same time exhibiting
+equal, and superior properties to those of Lithium Niobate. We demonstrate that
+it is possible to manufacture low loss photonic integrated circuits using
+Lithium Tantalate, a material that is already commercially adopted for acoustic
+filters in 5G and 6G. We show that LiTaO3 posses equally attractive optical
+properties and can be etched with high precision and negligible residues using
+DUV lithography, diamond like carbon (DLC) as a hard mask and alkaline wet
+etching. Using this approach we demonstrate microresonators with an intrinsic
+cavity linewidth of 26.8 MHz, corresponding to a linear loss of 5.6 dB/m and
+demonstrate a Mach Zehnder modulator with Vpi L = 4.2 V cm half-wave voltage
+length product. In comparison to Lithium Niobate, the photonic integrated
+circuits based on LiTaO3 exhibit a much lower birefringence, allowing
+high-density circuits and broadband operation over all telecommunication bands
+(O to L band), exhibit higher photorefractive damage threshold, and lower
+microwave loss tangent. Moreover, we show that the platform supports generation
+of soliton microcombs in X-Cut LiTaO3 racetrack microresonator with
+electronically detectable repetition rate, i.e. 30.1 GHz.
+",scalable,True,1,"The abstract strongly promotes the proposed platform through claims of scalable low-cost manufacturing, equal or superior properties, high precision, and attractive optical properties."
+1602.05249,2016-02-17T00:13:27,"  Accurate antenna beam models are critical for radio observations aiming to
+isolate the redshifted 21cm spectral line emission from the Dark Ages and the
+Epoch of Reionization and unlock the scientific potential of 21cm cosmology.
+Past work has focused on characterizing mean antenna beam models using either
+satellite signals or astronomical sources as calibrators, but
+antenna-to-antenna variation due to imperfect instrumentation has remained
+unexplored. We characterize this variation for the Murchison Widefield Array
+(MWA) through laboratory measurements and simulations, finding typical
+deviations of order +/- 10-20% near the edges of the main lobe and in the
+sidelobes. We consider the ramifications of these results for image- and power
+spectrum-based science. In particular, we simulate visibilities measured by a
+100m baseline and find that using an otherwise perfect foreground model,
+unmodeled beamforming errors severely limit foreground subtraction accuracy
+within the region of Fourier space contaminated by foreground emission (the
+""wedge""). This region likely contains much of the cosmological signal, and
+accessing it will require measurement of per-antenna beam patterns. However,
+unmodeled beamforming errors do not contaminate the Fourier space region
+expected to be free of foreground contamination (the ""EOR window""), showing
+that foreground avoidance remains a viable strategy.
+",critical,True,0,“Critical” means essential in the technical context of radio observations and does not function as promotional language.
+1506.02540,2015-06-08T15:14:44,"  Consider a large uniformly mixing dynamic population, which has constant
+birth rate and exponentially distributed lifetimes, with mean population size
+$n$. A Markovian SIR (susceptible $\to$ infective $\to$ recovered) infectious
+disease, having importation of infectives, taking place in this population is
+analysed. The main situation treated is where $n\to\infty$, keeping the basic
+reproduction number $R_0$ as well as the importation rate of infectives fixed,
+but assuming that the quotient of the average infectious period and the average
+lifetime tends to 0 faster than $1/\log n$. It is shown that, as $ n \to
+\infty$, the behaviour of the 3-dimensional process describing the evolution of
+the fraction of the population that are susceptible, infective and recovered,
+is encapsulated in a 1-dimensional regenerative process $S=\{ S(t);t\ge 0\}$
+describing the limiting fraction of the population that are susceptible. The
+process $S$ grows deterministically, except at one random time point per
+regenerative cycle, where it jumps down by a size that is completely determined
+by the waiting time since the previous jump. Properties of the process $S$,
+including the jump size and stationary distributions, are determined.
+",,False,0,"The abstract presents a mathematical limiting process and its properties in a neutral, technical manner."
+cond-mat/0702448,2007-02-20T18:53:50,"  We describe and implement a technique for extracting forces from the
+relaxation of an overdamped thermal system with normal modes. At sufficiently
+short time intervals, the evolution of a normal mode is well described by a
+one-dimensional Smoluchowski equation with constant drift velocity, v, and
+diffusion coefficient, D. By virtue of fluctuation-dissipation, these transport
+coefficients are simply related to conservative forces, F, acting on the normal
+mode: F = k_BT v/D. This relationship implicitly accounts for hydrodynamic
+interactions, requires no mechanical calibration, makes no assumptions about
+the form of conservative forces, and requires no prior knowledge of material
+properties. We apply this method to measure the electrostatic interactions of
+polymer microspheres suspended in nonpolar microemulsions.
+",,False,1,"Although no dictionary term is matched, the abstract emphasizes several advantages of the proposed technique, including no need for mechanical calibration, no assumptions about force form, and no prior knowledge of material properties."
+1906.02624,2019-06-06T14:59:15,"  The possibility of continuous tuning of the spectral properties of two types
+of planar metamaterials based on the moire effect by changing their geometric
+parameters is demonstrated both experimentally and numerically. It is shown
+that for a one-dimensional moire metamaterial obtained by superposition of two
+microstrip photonic crystals with close periods, the position of the stop band
+in the spectrum can be controlled by changing these periods. For the
+two-dimensional moire metamaterial formed by two identical periodic crossed
+structures with hexagonal symmetry, the ability to control the frequency of the
+surface state mode by changing the crossing angle of these structures relative
+to each other has been experimentally and numerically shown. It is numerically
+demonstrated that if the moire metamaterial is irradiated by the horn antenna,
+a surface wave propagating in the metamaterial plane appears in all directions
+beginning from its intersection point with the axis of the incident wave beam.
+From the application point of view, moire metamaterials of this type can be
+considered as promising prototype of microwave filters, whose spectral
+properties can be continuously and smoothly mechanically rearranged.
+",promising,True,1,The abstract describes the metamaterials as a “promising prototype” and emphasizes their potential as tunable microwave filters.
+1306.0004,2013-05-31T20:00:01,"  A ghost-free theory of gravity with two dynamical metrics both coupled to
+matter is shown to be consistent and viable. Its cosmological implications are
+studied, and the models, in particular in the context of partially massless
+gravity, are found to explain the cosmic acceleration without resorting to dark
+energy.
+",,False,1,The abstract characterizes the theory as “consistent and viable” and presents its ability to explain cosmic acceleration as a positive outcome.
+cond-mat/0703586,2007-03-22T16:33:15,"  We propose to use the Contractor Renormalization (CORE) technique in order to
+derive effective models for quantum magnets in a magnetic field. CORE is a
+powerful non-perturbative technique that can reduce the complexity of a given
+microscopic model by focusing on the low-energy part. We provide a detailed
+analysis of frustrated spin ladders which have been widely studied in the past:
+in particular, we discuss how to choose the building block and emphasize the
+use of their reduced density matrix. With a good choice of basis, CORE is able
+to reproduce the existence or not of magnetization plateaux in the whole phase
+diagram contrary to usual perturbation theory. We also address the issue of
+plateau formation in two-dimensional bilayers and point out the analogy between
+non-frustrated strongly anisotropic models and frustrated SU(2) ones.
+","powerful, effective",True,1,"The abstract describes CORE as a “powerful” technique and emphasizes that it can reproduce magnetization plateaux across the phase diagram, contrasting it favorably with usual perturbation theory."
+1304.6669,2013-04-23T16:08:53,"  The work is devoted to the analysis of the Resampling method proposed by A.
+Andronov and to the analysis of the Resampling method application possibility
+to the estimation and simulation of the calculation and logical systems
+reliability. The work Simple and Hierarchical method properties are considered,
+algorithms for variance are shown. The methods are applied for processes in the
+multitask operation system and queries to database analysis, a comparison with
+the classical method, that uses the empirical distribution functions, is made.
+Numerical examples illustrate the influence of different factors on the
+Resampling method efficiency.
+  The task of the sample size optimization has been considered. The dynamic
+programming method is applied to minimize the variance of the Resampling
+estimator. Optimization is applied for the analysis of queries to database, the
+numerical example illustrates the value of optimization.
+  The case of partially known distributions is considered. It is shown how to
+use the Resampling approach in the case when the distributions of some input
+variables are known. The method is applied to database query analysis and a
+comparison with Hierarchical Resampling is made.
+  The construction of the Resampling confidence intervals is considered. The
+algorithm for construction of the Resampling confidence intervals is shown and
+actual coverage probabilities are calculated. Examples for the multitask
+operation system analysis illustrate the calculation of the actual coverage
+probability algorithm.
+",,False,0,The abstract discusses method efficiency as a technical quantity and presents comparisons and calculations without clearly promotional language.
+2307.15987,2023-07-29T13:38:19,"  Despite the success of deep neural networks in medical image classification,
+the problem remains challenging as data annotation is time-consuming, and the
+class distribution is imbalanced due to the relative scarcity of diseases. To
+address this problem, we propose Class-Specific Distribution Alignment (CSDA),
+a semi-supervised learning framework based on self-training that is suitable to
+learn from highly imbalanced datasets. Specifically, we first provide a new
+perspective to distribution alignment by considering the process as a change of
+basis in the vector space spanned by marginal predictions, and then derive CSDA
+to capture class-dependent marginal predictions on both labeled and unlabeled
+data, in order to avoid the bias towards majority classes. Furthermore, we
+propose a Variable Condition Queue (VCQ) module to maintain a proportionately
+balanced number of unlabeled samples for each class. Experiments on three
+public datasets HAM10000, CheXpert and Kvasir show that our method provides
+competitive performance on semi-supervised skin disease, thoracic disease, and
+endoscopic image classification tasks.
+",,False,1,The abstract emphasizes the proposed framework's “competitive performance” across several classification tasks.
+2307.01460,2023-07-04T03:40:06,"  For a number $l\geq 2$, let ${\cal{G}}_l$ denote the family of graphs which
+have girth $2l+1$ and have no odd hole with length greater than $2l+1$. Wu, Xu
+and Xu conjectured that every graph in $\bigcup_{l\geq 2} {\cal{G}}_{l}$ is
+$3$-colorable. Chudnovsky et al., Wu et al., and Chen showed that every graph
+in ${\cal{G}}_2$, ${\cal{G}}_3$ and $\bigcup_{l\geq 5} {\cal{G}}_{l}$ is
+$3$-colorable respectively. In this paper, we prove that every graph in
+${\cal{G}}_4$ is $3$-colorable. This confirms Wu, Xu and Xu's conjecture.
+",,False,0,"The abstract reports a proof confirming a mathematical conjecture in a factual manner, without clear promotional language."
+2112.04577,2021-12-08T20:25:08,"  Generating high-quality random numbers with a Gaussian probability
+distribution function is an important and resource consuming computational task
+for many applications in the fields of machine learning and Monte Carlo
+algorithms. Recently, CMOS-based digital hardware architectures have been
+explored as specialized Gaussian random number generators (GRNGs). These
+CMOS-based GRNGs have a large area and require entropy sources at their input
+which increase the computing cost. Here, we propose a GRNG that works on the
+principle of the Boltzmann law in a physical system made from an interconnected
+network of thermally unstable magnetic tunnel junctions. The proposed hardware
+can produce multi-bit Gaussian random numbers at a gigahertz speed and can be
+configured to generate distributions with a desired mean and variance. An
+analytical derivation of the required interconnection and bias strengths is
+provided followed by numerical simulations to demonstrate the functionalities
+of the GRNG.
+",important,True,0,“Important” describes the relevance of random-number generation as a computational task. The abstract otherwise presents the proposed hardware and its evaluation descriptively.
+2306.00771,2023-06-01T15:04:17,"  This paper considers $A_\infty$-algebras whose higher products satisfy an
+analytic bound with respect to a fixed norm. We define a notion of right
+Calabi--Yau structures on such $A_\infty$-algebras and show that these give
+rise to cyclic minimal models satisfying the same analytic bound. This
+strengthens a theorem of Kontsevich--Soibelman, and yields a flexible method
+for obtaining analytic potentials of Hua-Keller.
+  We apply these results to the endomorphism DGAs of polystable sheaves
+considered by Toda, for which we construct a family of such right CY structures
+obtained from analytic germs of holomorphic volume forms on a projective
+variety. As a result, we can define a canonical cyclic analytic
+$A_\infty$-structure on the Ext-algebra of a polystable sheaf, which depends
+only on the analytic-local geometry of its support. This shows that the results
+of Toda can be extended to the quasi-projective setting, and yields a new
+method for comparing cyclic $A_\infty$-structures of sheaves on different
+Calabi--Yau varieties.
+",,False,1,"The abstract emphasizes that the results strengthen a previous theorem and provide a flexible, new method for comparing mathematical structures."
+2209.11452,2022-09-23T07:26:30,"  Considering Grover's Search Algorithm (GSA) with the standard diffuser stage
+applied, we revisit the $3$-qubit unique String Detection Problem (SDP) and
+extend the algorithm to $4$-qubit SDP with multiple winners. We then
+investigate unstructured search problems with non-uniform distributions and
+define the Orthogonal Vector Problem (OVP) under quantum settings. Although no
+numerically stable results is reached under the original GSA framework, we
+provide intuition behind our implementation and further observations on OVP. We
+further perform a special case analysis under the modified GSA framework which
+aims to stabilize the final measurement under arbitrary initial distribution.
+Based on the result of the analysis, we generalize the initial condition under
+which neither the original framework nor the modification works. Instead of
+utilizing GSA, we also propose a short-depth circuit that can calculate the
+orthogonal pair for a given vector represented as a binary string with constant
+runtime.
+",unique,True,0,"“Unique” is part of the technical name “unique String Detection Problem,” rather than an evaluative claim about the paper's contribution."
+1308.3257,2013-08-14T21:34:06,"  We investigate whether pure deflagration models of Chandrasekhar-mass
+carbon-oxygen white dwarf stars can account for one or more subclass of the
+observed population of Type Ia supernova (SN Ia) explosions. We compute a set
+of 3D full-star hydrodynamic explosion models, in which the deflagration
+strength is parametrized using the multispot ignition approach. For each model,
+we calculate detailed nucleosynthesis yields in a post-processing step with a
+384 nuclide nuclear network. We also compute synthetic observables with our 3D
+Monte Carlo radiative transfer code for comparison with observations. For weak
+and intermediate deflagration strengths (energy release E_nuc <~ 1.1 x 10^51
+erg), we find that the explosion leaves behind a bound remnant enriched with 3
+to 10 per cent (by mass) of deflagration ashes. However, we do not obtain the
+large kick velocities recently reported in the literature. We find that weak
+deflagrations with E_nuc ~ 0.5 x 10^51 erg fit well both the light curves and
+spectra of 2002cx-like SNe Ia, and models with even lower explosion energies
+could explain some of the fainter members of this subclass. By comparing our
+synthetic observables with the properties of SNe Ia, we can exclude the
+brightest, most vigorously ignited models as candidates for any observed class
+of SN Ia: their B - V colours deviate significantly from both normal and
+2002cx-like SNe Ia and they are too bright to be candidates for other
+subclasses.
+",,False,0,"The abstract reports model comparisons and fit to observed supernova properties in a technical, evidence-based manner."
+2004.05880,2020-04-06T21:33:45,"  This paper is about describing the features of a software that was developed
+for its user safety which we called SecureIT is a android based soft ware using
+Android SDK along with Firebase and Google map SDK along with Node.Js. The aim
+of developing this project was to make sure and taking its users safety to a
+next level. Actually now a days some crime incidents like rapes, fire accidents
+and snatchings are very common and we believe many of those can be prevented if
+victim got support at the right time. According to the well known daily news
+paper of Bangladesh The Daily Star there were about 1413 women was rapped where
+76 women were dead in 2019. On the same pa-per it also said that in 2018 and
+2017 the number of rapes were 732 and 818 where we can easily get that the
+number increases to almost double in 2019. Where we get a point that if those
+girls get support or get people known about their location at the right time
+they might get rid of the situation and the number of rapes could be reduced a
+lot because we all know that now a days using mo-bile smartphone is too easy
+for people. Although leading Chinese mobile phone company Xiaomi introduced a
+new feature Emergency SOS service in their mobile phones at the end of 2018
+with a MIUI 10 update but this feature is only limited to the Xiaomi phones and
+it was well advertised as well. This paper will briefly describe all the
+features of our software and its usages.
+",,False,1,"The abstract uses strongly promotional framing, claiming that the software can take user safety “to a next level” and prevent serious incidents through timely support."
+2105.11658,2021-05-25T04:26:16,"  A model based on the classic non-interacting Ehrenfest urn model with
+two-urns is generalized to $M$ urns with the introduction of interactions for
+particles within the same urn. As the inter-particle interaction strength is
+varied, phases of different levels of non-uniformity emerge and their
+stabilities are calculated analytically. In particular, coexistence of locally
+stable uniform and non-uniform phases connected by first-order transition
+occurs. The phase transition threshold and energy barrier can be derived
+exactly together with the phase diagram obtained analytically. These analytic
+results are further confirmed by Monte Carlo simulations.
+",,False,0,"The abstract presents analytical results and Monte Carlo confirmation of phase transitions in a neutral, technical manner."
+1111.6334,2011-11-28T02:44:53,"  We consider the root lattice $A_n$ and derive explicit formulae for the
+moments of its Voronoi cell. We then show that these formulae enable accurate
+prediction of the error probability of lattice codes constructed from $A_n$.
+",,False,0,The abstract reports mathematical formulae and their use for accurate prediction of error probability without clearly promotional language.
+2305.16958,2023-05-26T14:14:51,"  Autoregressive language models are trained by minimizing the cross-entropy of
+the model distribution Q relative to the data distribution P -- that is,
+minimizing the forward cross-entropy, which is equivalent to maximum likelihood
+estimation (MLE). We have observed that models trained in this way may
+""over-generalize"", in the sense that they produce non-human-like text.
+Moreover, we believe that reverse cross-entropy, i.e., the cross-entropy of P
+relative to Q, is a better reflection of how a human would evaluate text
+generated by a model. Hence, we propose learning with MixCE, an objective that
+mixes the forward and reverse cross-entropies. We evaluate models trained with
+this objective on synthetic data settings (where P is known) and real data, and
+show that the resulting models yield better generated text without complex
+decoding strategies. Our code and models are publicly available at
+https://github.com/bloomberg/mixce-acl2023
+",,False,1,The abstract promotes the proposed objective by claiming that it produces better generated text without complex decoding strategies.
+1805.05349,2018-05-14T18:00:08,"  The EAGLE simulation suite has previously been used to investigate the
+relationship between the stellar mass of galaxies, $M_{*}$, and the properties
+of dark matter halos, using the hydrodynamical reference simulation combined
+with a dark matter only (DMO) simulation having identical initial conditions.
+The stellar masses of central galaxies in halos with $M_{\mathrm{200c}} >
+10^{11} \mathrm{M_{\odot}}$ were shown to correlate with the DMO halo maximum
+circular velocity, with $\approx 0.2$ dex of scatter that is uncorrelated with
+other DMO halo properties. Here we revisit the origin of the scatter in the
+$M_{*}-V_{\mathrm{max, DMO}}$ relation in EAGLE at $z = 0.1$. We find that the
+scatter in $M_{*}$ correlates with the mean age of the galaxy stellar
+population such that more massive galaxies at fixed $V_{\mathrm{max, DMO}}$ are
+younger. The scatter in the stellar mass and mean stellar population age
+results from variation in the baryonic mass, $M_{\mathrm{bary}} =
+M_{\mathrm{gas}} + M_{*}$, of the galaxies' progenitors at fixed halo mass and
+concentration. At the redshift of peak correlation ($z \approx 1$), the
+progenitor baryonic mass accounts for $75\%$ of the variance in the $z=0.1$
+$M_{*}-V_{\mathrm{max, DMO}}$ relation. The scatter in the baryonic mass, in
+turn, is primarily set by differences in feedback strength and gas accretion
+over the course of the evolution of each halo.
+",,False,0,"The abstract reports correlations and explanatory factors in a galaxy-formation simulation in a neutral, descriptive manner."
